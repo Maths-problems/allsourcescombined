@@ -1,0 +1,3401 @@
+// ===== FULL DIRECTORY TREE (tree /f) =====
+Folder PATH listing for volume Windows
+Volume serial number is FC3F-2F05
+C:.
+�   .gitattributes
+�   .gitignore
+�   AllSourcesCombined.txt
+�   build.gradle
+�   gradle.properties
+�   gradlew
+�   gradlew.bat
+�   LICENSE
+�   settings.gradle
+�   
++---.gradle
+�   �   file-system.probe
+�   �   
+�   +---8.10
+�   �   �   gc.properties
+�   �   �   
+�   �   +---checksums
+�   �   �       checksums.lock
+�   �   �       md5-checksums.bin
+�   �   �       sha1-checksums.bin
+�   �   �       
+�   �   +---dependencies-accessors
+�   �   �       gc.properties
+�   �   �       
+�   �   +---executionHistory
+�   �   �       executionHistory.bin
+�   �   �       executionHistory.lock
+�   �   �       
+�   �   +---expanded
+�   �   +---fileChanges
+�   �   �       last-build.bin
+�   �   �       
+�   �   +---fileHashes
+�   �   �       fileHashes.bin
+�   �   �       fileHashes.lock
+�   �   �       resourceHashesCache.bin
+�   �   �       
+�   �   +---vcsMetadata
+�   +---buildOutputCleanup
+�   �       buildOutputCleanup.lock
+�   �       cache.properties
+�   �       outputFiles.bin
+�   �       
+�   +---loom-cache
+�   �   �   launch.cfg
+�   �   �   log4j.xml
+�   �   �   remapClasspath.txt
+�   �   �   
+�   �   +---minecraftMaven
+�   �   �   +---net
+�   �   �       +---minecraft
+�   �   �           +---minecraft-merged-0370f3a966
+�   �   �               +---1.20.1-net.fabricmc.yarn.1_20_1.1.20.1+build.7-v2
+�   �   �                       minecraft-merged-0370f3a966-1.20.1-net.fabricmc.yarn.1_20_1.1.20.1+build.7-v2.jar
+�   �   �                       minecraft-merged-0370f3a966-1.20.1-net.fabricmc.yarn.1_20_1.1.20.1+build.7-v2.pom
+�   �   �                       
+�   �   +---natives
+�   �   �   +---1.20.1
+�   �   +---remapped_mods
+�   �       +---net_fabricmc_yarn_1_20_1_1_20_1_build_7_v2
+�   �           +---com
+�   �           �   +---terraformersmc
+�   �           �       +---modmenu
+�   �           �           +---7.2.2
+�   �           �                   modmenu-7.2.2-sources.jar
+�   �           �                   modmenu-7.2.2.jar
+�   �           �                   modmenu-7.2.2.pom
+�   �           �                   
+�   �           +---me
+�   �           �   +---shedaniel
+�   �           �       +---cloth
+�   �           �           +---basic-math
+�   �           �           �   +---0.6.1
+�   �           �           �           basic-math-0.6.1-sources.jar
+�   �           �           �           basic-math-0.6.1.jar
+�   �           �           �           basic-math-0.6.1.pom
+�   �           �           �           
+�   �           �           +---cloth-config-fabric
+�   �           �               +---11.1.136
+�   �           �                       cloth-config-fabric-11.1.136.jar
+�   �           �                       cloth-config-fabric-11.1.136.pom
+�   �           �                       
+�   �           +---net
+�   �               +---fabricmc
+�   �                   +---fabric-api
+�   �                       +---fabric-api
+�   �                       �   +---0.92.7+1.20.1
+�   �                       �           fabric-api-0.92.7+1.20.1-sources.jar
+�   �                       �           fabric-api-0.92.7+1.20.1.jar
+�   �                       �           fabric-api-0.92.7+1.20.1.pom
+�   �                       �           
+�   �                       +---fabric-api-base
+�   �                       �   +---0.4.32+1802ada577
+�   �                       �           fabric-api-base-0.4.32+1802ada577-sources.jar
+�   �                       �           fabric-api-base-0.4.32+1802ada577.jar
+�   �                       �           fabric-api-base-0.4.32+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-api-lookup-api-v1
+�   �                       �   +---1.6.37+1802ada577
+�   �                       �           fabric-api-lookup-api-v1-1.6.37+1802ada577-sources.jar
+�   �                       �           fabric-api-lookup-api-v1-1.6.37+1802ada577.jar
+�   �                       �           fabric-api-lookup-api-v1-1.6.37+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-biome-api-v1
+�   �                       �   +---13.0.15+93aa238b77
+�   �                       �           fabric-biome-api-v1-13.0.15+93aa238b77-sources.jar
+�   �                       �           fabric-biome-api-v1-13.0.15+93aa238b77.jar
+�   �                       �           fabric-biome-api-v1-13.0.15+93aa238b77.pom
+�   �                       �           
+�   �                       +---fabric-block-api-v1
+�   �                       �   +---1.0.12+1802ada577
+�   �                       �           fabric-block-api-v1-1.0.12+1802ada577-sources.jar
+�   �                       �           fabric-block-api-v1-1.0.12+1802ada577.jar
+�   �                       �           fabric-block-api-v1-1.0.12+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-block-view-api-v2
+�   �                       �   +---1.0.3+924f046a77
+�   �                       �           fabric-block-view-api-v2-1.0.3+924f046a77-sources.jar
+�   �                       �           fabric-block-view-api-v2-1.0.3+924f046a77.jar
+�   �                       �           fabric-block-view-api-v2-1.0.3+924f046a77.pom
+�   �                       �           
+�   �                       +---fabric-blockrenderlayer-v1
+�   �                       �   +---1.1.42+1802ada577
+�   �                       �           fabric-blockrenderlayer-v1-1.1.42+1802ada577-sources.jar
+�   �                       �           fabric-blockrenderlayer-v1-1.1.42+1802ada577.jar
+�   �                       �           fabric-blockrenderlayer-v1-1.1.42+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-client-tags-api-v1
+�   �                       �   +---1.1.3+1802ada577
+�   �                       �           fabric-client-tags-api-v1-1.1.3+1802ada577-sources.jar
+�   �                       �           fabric-client-tags-api-v1-1.1.3+1802ada577.jar
+�   �                       �           fabric-client-tags-api-v1-1.1.3+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-command-api-v1
+�   �                       �   +---1.2.35+f71b366f77
+�   �                       �           fabric-command-api-v1-1.2.35+f71b366f77-sources.jar
+�   �                       �           fabric-command-api-v1-1.2.35+f71b366f77.jar
+�   �                       �           fabric-command-api-v1-1.2.35+f71b366f77.pom
+�   �                       �           
+�   �                       +---fabric-command-api-v2
+�   �                       �   +---2.2.14+1802ada577
+�   �                       �           fabric-command-api-v2-2.2.14+1802ada577-sources.jar
+�   �                       �           fabric-command-api-v2-2.2.14+1802ada577.jar
+�   �                       �           fabric-command-api-v2-2.2.14+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-commands-v0
+�   �                       �   +---0.2.52+df3654b377
+�   �                       �           fabric-commands-v0-0.2.52+df3654b377-sources.jar
+�   �                       �           fabric-commands-v0-0.2.52+df3654b377.jar
+�   �                       �           fabric-commands-v0-0.2.52+df3654b377.pom
+�   �                       �           
+�   �                       +---fabric-containers-v0
+�   �                       �   +---0.1.67+df3654b377
+�   �                       �           fabric-containers-v0-0.1.67+df3654b377-sources.jar
+�   �                       �           fabric-containers-v0-0.1.67+df3654b377.jar
+�   �                       �           fabric-containers-v0-0.1.67+df3654b377.pom
+�   �                       �           
+�   �                       +---fabric-content-registries-v0
+�   �                       �   +---4.0.13+1802ada577
+�   �                       �           fabric-content-registries-v0-4.0.13+1802ada577-sources.jar
+�   �                       �           fabric-content-registries-v0-4.0.13+1802ada577.jar
+�   �                       �           fabric-content-registries-v0-4.0.13+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-convention-tags-v1
+�   �                       �   +---1.5.6+1802ada577
+�   �                       �           fabric-convention-tags-v1-1.5.6+1802ada577-sources.jar
+�   �                       �           fabric-convention-tags-v1-1.5.6+1802ada577.jar
+�   �                       �           fabric-convention-tags-v1-1.5.6+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-crash-report-info-v1
+�   �                       �   +---0.2.20+1802ada577
+�   �                       �           fabric-crash-report-info-v1-0.2.20+1802ada577-sources.jar
+�   �                       �           fabric-crash-report-info-v1-0.2.20+1802ada577.jar
+�   �                       �           fabric-crash-report-info-v1-0.2.20+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-data-attachment-api-v1
+�   �                       �   +---1.0.2+de0fd6d177
+�   �                       �           fabric-data-attachment-api-v1-1.0.2+de0fd6d177-sources.jar
+�   �                       �           fabric-data-attachment-api-v1-1.0.2+de0fd6d177.jar
+�   �                       �           fabric-data-attachment-api-v1-1.0.2+de0fd6d177.pom
+�   �                       �           
+�   �                       +---fabric-data-generation-api-v1
+�   �                       �   +---12.3.7+1802ada577
+�   �                       �           fabric-data-generation-api-v1-12.3.7+1802ada577-sources.jar
+�   �                       �           fabric-data-generation-api-v1-12.3.7+1802ada577.jar
+�   �                       �           fabric-data-generation-api-v1-12.3.7+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-dimensions-v1
+�   �                       �   +---2.1.55+1802ada577
+�   �                       �           fabric-dimensions-v1-2.1.55+1802ada577-sources.jar
+�   �                       �           fabric-dimensions-v1-2.1.55+1802ada577.jar
+�   �                       �           fabric-dimensions-v1-2.1.55+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-entity-events-v1
+�   �                       �   +---1.6.1+1c78457f77
+�   �                       �           fabric-entity-events-v1-1.6.1+1c78457f77-sources.jar
+�   �                       �           fabric-entity-events-v1-1.6.1+1c78457f77.jar
+�   �                       �           fabric-entity-events-v1-1.6.1+1c78457f77.pom
+�   �                       �           
+�   �                       +---fabric-events-interaction-v0
+�   �                       �   +---0.6.5+13a40c6677
+�   �                       �           fabric-events-interaction-v0-0.6.5+13a40c6677-sources.jar
+�   �                       �           fabric-events-interaction-v0-0.6.5+13a40c6677.jar
+�   �                       �           fabric-events-interaction-v0-0.6.5+13a40c6677.pom
+�   �                       �           
+�   �                       +---fabric-events-lifecycle-v0
+�   �                       �   +---0.2.64+df3654b377
+�   �                       �           fabric-events-lifecycle-v0-0.2.64+df3654b377-sources.jar
+�   �                       �           fabric-events-lifecycle-v0-0.2.64+df3654b377.jar
+�   �                       �           fabric-events-lifecycle-v0-0.2.64+df3654b377.pom
+�   �                       �           
+�   �                       +---fabric-game-rule-api-v1
+�   �                       �   +---1.0.41+1802ada577
+�   �                       �           fabric-game-rule-api-v1-1.0.41+1802ada577-sources.jar
+�   �                       �           fabric-game-rule-api-v1-1.0.41+1802ada577.jar
+�   �                       �           fabric-game-rule-api-v1-1.0.41+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-gametest-api-v1
+�   �                       �   +---1.2.15+1802ada577
+�   �                       �           fabric-gametest-api-v1-1.2.15+1802ada577-sources.jar
+�   �                       �           fabric-gametest-api-v1-1.2.15+1802ada577.jar
+�   �                       �           fabric-gametest-api-v1-1.2.15+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-item-api-v1
+�   �                       �   +---2.1.29+1802ada577
+�   �                       �           fabric-item-api-v1-2.1.29+1802ada577-sources.jar
+�   �                       �           fabric-item-api-v1-2.1.29+1802ada577.jar
+�   �                       �           fabric-item-api-v1-2.1.29+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-item-group-api-v1
+�   �                       �   +---4.0.14+1802ada577
+�   �                       �           fabric-item-group-api-v1-4.0.14+1802ada577-sources.jar
+�   �                       �           fabric-item-group-api-v1-4.0.14+1802ada577.jar
+�   �                       �           fabric-item-group-api-v1-4.0.14+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-key-binding-api-v1
+�   �                       �   +---1.0.38+1802ada577
+�   �                       �           fabric-key-binding-api-v1-1.0.38+1802ada577-sources.jar
+�   �                       �           fabric-key-binding-api-v1-1.0.38+1802ada577.jar
+�   �                       �           fabric-key-binding-api-v1-1.0.38+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-keybindings-v0
+�   �                       �   +---0.2.36+df3654b377
+�   �                       �           fabric-keybindings-v0-0.2.36+df3654b377-sources.jar
+�   �                       �           fabric-keybindings-v0-0.2.36+df3654b377.jar
+�   �                       �           fabric-keybindings-v0-0.2.36+df3654b377.pom
+�   �                       �           
+�   �                       +---fabric-lifecycle-events-v1
+�   �                       �   +---2.2.23+1802ada577
+�   �                       �           fabric-lifecycle-events-v1-2.2.23+1802ada577-sources.jar
+�   �                       �           fabric-lifecycle-events-v1-2.2.23+1802ada577.jar
+�   �                       �           fabric-lifecycle-events-v1-2.2.23+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-loot-api-v2
+�   �                       �   +---1.2.3+1802ada577
+�   �                       �           fabric-loot-api-v2-1.2.3+1802ada577-sources.jar
+�   �                       �           fabric-loot-api-v2-1.2.3+1802ada577.jar
+�   �                       �           fabric-loot-api-v2-1.2.3+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-loot-tables-v1
+�   �                       �   +---1.1.47+9e7660c677
+�   �                       �           fabric-loot-tables-v1-1.1.47+9e7660c677-sources.jar
+�   �                       �           fabric-loot-tables-v1-1.1.47+9e7660c677.jar
+�   �                       �           fabric-loot-tables-v1-1.1.47+9e7660c677.pom
+�   �                       �           
+�   �                       +---fabric-message-api-v1
+�   �                       �   +---5.1.10+1802ada577
+�   �                       �           fabric-message-api-v1-5.1.10+1802ada577-sources.jar
+�   �                       �           fabric-message-api-v1-5.1.10+1802ada577.jar
+�   �                       �           fabric-message-api-v1-5.1.10+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-mining-level-api-v1
+�   �                       �   +---2.1.52+1802ada577
+�   �                       �           fabric-mining-level-api-v1-2.1.52+1802ada577-sources.jar
+�   �                       �           fabric-mining-level-api-v1-2.1.52+1802ada577.jar
+�   �                       �           fabric-mining-level-api-v1-2.1.52+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-model-loading-api-v1
+�   �                       �   +---1.0.4+1802ada577
+�   �                       �           fabric-model-loading-api-v1-1.0.4+1802ada577-sources.jar
+�   �                       �           fabric-model-loading-api-v1-1.0.4+1802ada577.jar
+�   �                       �           fabric-model-loading-api-v1-1.0.4+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-models-v0
+�   �                       �   +---0.4.3+9386d8a777
+�   �                       �           fabric-models-v0-0.4.3+9386d8a777-sources.jar
+�   �                       �           fabric-models-v0-0.4.3+9386d8a777.jar
+�   �                       �           fabric-models-v0-0.4.3+9386d8a777.pom
+�   �                       �           
+�   �                       +---fabric-networking-api-v1
+�   �                       �   +---1.3.14+a158aa0477
+�   �                       �           fabric-networking-api-v1-1.3.14+a158aa0477-sources.jar
+�   �                       �           fabric-networking-api-v1-1.3.14+a158aa0477.jar
+�   �                       �           fabric-networking-api-v1-1.3.14+a158aa0477.pom
+�   �                       �           
+�   �                       +---fabric-networking-v0
+�   �                       �   +---0.3.54+df3654b377
+�   �                       �           fabric-networking-v0-0.3.54+df3654b377-sources.jar
+�   �                       �           fabric-networking-v0-0.3.54+df3654b377.jar
+�   �                       �           fabric-networking-v0-0.3.54+df3654b377.pom
+�   �                       �           
+�   �                       +---fabric-object-builder-api-v1
+�   �                       �   +---11.1.5+e35120df77
+�   �                       �           fabric-object-builder-api-v1-11.1.5+e35120df77-sources.jar
+�   �                       �           fabric-object-builder-api-v1-11.1.5+e35120df77.jar
+�   �                       �           fabric-object-builder-api-v1-11.1.5+e35120df77.pom
+�   �                       �           
+�   �                       +---fabric-particles-v1
+�   �                       �   +---1.1.3+1802ada577
+�   �                       �           fabric-particles-v1-1.1.3+1802ada577-sources.jar
+�   �                       �           fabric-particles-v1-1.1.3+1802ada577.jar
+�   �                       �           fabric-particles-v1-1.1.3+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-recipe-api-v1
+�   �                       �   +---1.0.24+1802ada577
+�   �                       �           fabric-recipe-api-v1-1.0.24+1802ada577-sources.jar
+�   �                       �           fabric-recipe-api-v1-1.0.24+1802ada577.jar
+�   �                       �           fabric-recipe-api-v1-1.0.24+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-registry-sync-v0
+�   �                       �   +---2.3.6+1802ada577
+�   �                       �           fabric-registry-sync-v0-2.3.6+1802ada577-sources.jar
+�   �                       �           fabric-registry-sync-v0-2.3.6+1802ada577.jar
+�   �                       �           fabric-registry-sync-v0-2.3.6+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-renderer-api-v1
+�   �                       �   +---3.2.2+1802ada577
+�   �                       �           fabric-renderer-api-v1-3.2.2+1802ada577-sources.jar
+�   �                       �           fabric-renderer-api-v1-3.2.2+1802ada577.jar
+�   �                       �           fabric-renderer-api-v1-3.2.2+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-renderer-indigo
+�   �                       �   +---1.5.3+85287f9f77
+�   �                       �           fabric-renderer-indigo-1.5.3+85287f9f77-sources.jar
+�   �                       �           fabric-renderer-indigo-1.5.3+85287f9f77.jar
+�   �                       �           fabric-renderer-indigo-1.5.3+85287f9f77.pom
+�   �                       �           
+�   �                       +---fabric-renderer-registries-v1
+�   �                       �   +---3.2.47+df3654b377
+�   �                       �           fabric-renderer-registries-v1-3.2.47+df3654b377-sources.jar
+�   �                       �           fabric-renderer-registries-v1-3.2.47+df3654b377.jar
+�   �                       �           fabric-renderer-registries-v1-3.2.47+df3654b377.pom
+�   �                       �           
+�   �                       +---fabric-rendering-data-attachment-v1
+�   �                       �   +---0.3.39+92a0d36777
+�   �                       �           fabric-rendering-data-attachment-v1-0.3.39+92a0d36777.jar
+�   �                       �           fabric-rendering-data-attachment-v1-0.3.39+92a0d36777.pom
+�   �                       �           
+�   �                       +---fabric-rendering-fluids-v1
+�   �                       �   +---3.0.29+1802ada577
+�   �                       �           fabric-rendering-fluids-v1-3.0.29+1802ada577-sources.jar
+�   �                       �           fabric-rendering-fluids-v1-3.0.29+1802ada577.jar
+�   �                       �           fabric-rendering-fluids-v1-3.0.29+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-rendering-v0
+�   �                       �   +---1.1.50+df3654b377
+�   �                       �           fabric-rendering-v0-1.1.50+df3654b377-sources.jar
+�   �                       �           fabric-rendering-v0-1.1.50+df3654b377.jar
+�   �                       �           fabric-rendering-v0-1.1.50+df3654b377.pom
+�   �                       �           
+�   �                       +---fabric-rendering-v1
+�   �                       �   +---3.0.9+1802ada577
+�   �                       �           fabric-rendering-v1-3.0.9+1802ada577-sources.jar
+�   �                       �           fabric-rendering-v1-3.0.9+1802ada577.jar
+�   �                       �           fabric-rendering-v1-3.0.9+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-resource-conditions-api-v1
+�   �                       �   +---2.3.9+1802ada577
+�   �                       �           fabric-resource-conditions-api-v1-2.3.9+1802ada577-sources.jar
+�   �                       �           fabric-resource-conditions-api-v1-2.3.9+1802ada577.jar
+�   �                       �           fabric-resource-conditions-api-v1-2.3.9+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-resource-loader-v0
+�   �                       �   +---0.11.12+fb82e9d777
+�   �                       �           fabric-resource-loader-v0-0.11.12+fb82e9d777-sources.jar
+�   �                       �           fabric-resource-loader-v0-0.11.12+fb82e9d777.jar
+�   �                       �           fabric-resource-loader-v0-0.11.12+fb82e9d777.pom
+�   �                       �           
+�   �                       +---fabric-screen-api-v1
+�   �                       �   +---2.0.9+1802ada577
+�   �                       �           fabric-screen-api-v1-2.0.9+1802ada577-sources.jar
+�   �                       �           fabric-screen-api-v1-2.0.9+1802ada577.jar
+�   �                       �           fabric-screen-api-v1-2.0.9+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-screen-handler-api-v1
+�   �                       �   +---1.3.33+1802ada577
+�   �                       �           fabric-screen-handler-api-v1-1.3.33+1802ada577-sources.jar
+�   �                       �           fabric-screen-handler-api-v1-1.3.33+1802ada577.jar
+�   �                       �           fabric-screen-handler-api-v1-1.3.33+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-sound-api-v1
+�   �                       �   +---1.0.14+1802ada577
+�   �                       �           fabric-sound-api-v1-1.0.14+1802ada577-sources.jar
+�   �                       �           fabric-sound-api-v1-1.0.14+1802ada577.jar
+�   �                       �           fabric-sound-api-v1-1.0.14+1802ada577.pom
+�   �                       �           
+�   �                       +---fabric-transfer-api-v1
+�   �                       �   +---3.3.6+8dd72ea377
+�   �                       �           fabric-transfer-api-v1-3.3.6+8dd72ea377-sources.jar
+�   �                       �           fabric-transfer-api-v1-3.3.6+8dd72ea377.jar
+�   �                       �           fabric-transfer-api-v1-3.3.6+8dd72ea377.pom
+�   �                       �           
+�   �                       +---fabric-transitive-access-wideners-v1
+�   �                           +---4.3.2+1802ada577
+�   �                                   fabric-transitive-access-wideners-v1-4.3.2+1802ada577.jar
+�   �                                   fabric-transitive-access-wideners-v1-4.3.2+1802ada577.pom
+�   �                                   
+�   +---vcs-1
+�           gc.properties
+�           
++---.vscode
+�       settings.json
+�       
++---build
+�   +---classes
+�   �   +---java
+�   �       +---main
+�   �           �   quantum-refmap.json
+�   �           �   
+�   �           +---com
+�   �               +---imsooffline
+�   �                   +---quantum
+�   �                       �   QuantumMod.class
+�   �                       �   
+�   �                       +---config
+�   �                       �   �   QuantumConfig.class
+�   �                       �   �   QuantumModMenuIntegration.class
+�   �                       �   �   QuantumOverlay.class
+�   �                       �   �   
+�   �                       �   +---gui
+�   �                       �           QuantumSettingsScreen$1.class
+�   �                       �           QuantumSettingsScreen$PresetOption.class
+�   �                       �           QuantumSettingsScreen.class
+�   �                       �           
+�   �                       +---engine
+�   �                       �   +---core
+�   �                       �   �       Engine.class
+�   �                       �   �       
+�   �                       �   +---render
+�   �                       �   �   +---pipeline
+�   �                       �   �   �       GPURenderer.class
+�   �                       �   �   �       
+�   �                       �   �   +---shader
+�   �                       �   �           ShaderLoader.class
+�   �                       �   �           
+�   �                       �   +---util
+�   �                       �   �       MathUtil.class
+�   �                       �   �       Vector3.class
+�   �                       �   �       
+�   �                       �   +---world
+�   �                       �           Chunk.class
+�   �                       �           ChunkManager.class
+�   �                       �           ChunkStorage$DirtyChunkCallback.class
+�   �                       �           ChunkStorage.class
+�   �                       �           
+�   �                       +---mixin
+�   �                               WorldRendererMixin.class
+�   �                               
+�   +---generated
+�   �   +---sources
+�   �       +---annotationProcessor
+�   �       �   +---java
+�   �       �       +---main
+�   �       +---headers
+�   �           +---java
+�   �               +---main
+�   +---loom-cache
+�   �       mixin-map-net.fabricmc.yarn.1_20_1.1.20.1+build.7-v2.main.tiny
+�   �       
+�   +---resources
+�   �   +---main
+�   �       �   fabric.mod.json
+�   �       �   quantum.mixins.json
+�   �       �   
+�   �       +---assets
+�   �           +---quantum
+�   �               �   icon.png
+�   �               �   
+�   �               +---shader
+�   �                   +---programs
+�   �                       +---quantum
+�   �                               build_meshlet.comp
+�   �                               compact_draws.comp
+�   �                               cull_cluster.comp
+�   �                               hzb_build.comp
+�   �                               reset_indirect.comp
+�   �                               reset_instance.comp
+�   �                               temporal.comp
+�   �                               visibility.comp
+�   �                               
+�   +---tmp
+�       +---compileJava
+�               previous-compilation-data.bin
+�               
++---gradle
+�   +---wrapper
+�           gradle-wrapper.jar
+�           gradle-wrapper.properties
+�           
++---run
+�   �   options.txt
+�   �   usercache.json
+�   �   
+�   +---config
+�   �   �   modmenu.json
+�   �   �   
+�   �   +---fabric
+�   �           indigo-renderer.properties
+�   �           
+�   +---crash-reports
+�   �       crash-2026-04-19_03.02.18-client.txt
+�   �       crash-2026-04-19_03.04.16-client.txt
+�   �       crash-2026-04-19_03.35.37-client.txt
+�   �       crash-2026-04-19_03.37.22-client.txt
+�   �       crash-2026-04-19_03.38.55-client.txt
+�   �       crash-2026-04-19_03.40.50-client.txt
+�   �       crash-2026-04-21_10.49.20-client.txt
+�   �       crash-2026-04-21_10.53.40-client.txt
+�   �       crash-2026-04-21_10.57.54-client.txt
+�   �       
+�   +---data
+�   �       fabricDefaultResourcePacks.dat
+�   �       
+�   +---logs
+�   �   �   2026-04-19-1.log.gz
+�   �   �   2026-04-19-2.log.gz
+�   �   �   2026-04-19-3.log.gz
+�   �   �   2026-04-19-4.log.gz
+�   �   �   2026-04-19-5.log.gz
+�   �   �   2026-04-19-6.log.gz
+�   �   �   2026-04-19-7.log.gz
+�   �   �   2026-04-21-1.log.gz
+�   �   �   2026-04-21-2.log.gz
+�   �   �   2026-04-21-3.log.gz
+�   �   �   debug-1.log.gz
+�   �   �   debug-2.log.gz
+�   �   �   debug-3.log.gz
+�   �   �   debug-4.log.gz
+�   �   �   debug-5.log.gz
+�   �   �   debug.log
+�   �   �   latest.log
+�   �   �   
+�   �   +---telemetry
+�   +---mods
+�   +---resourcepacks
+�   +---resources
+�   +---saves
+�       +---ima teter
+�           �   level.dat
+�           �   level.dat_old
+�           �   session.lock
+�           �   
+�           +---advancements
+�           �       483a9f6c-d89c-3cd9-9ee4-92f25a76c0c5.json
+�           �       8896e73a-aee7-316e-8768-fb46f8d5ace7.json
+�           �       fa57a584-be0c-37cc-aa91-b7d78367c493.json
+�           �       
+�           +---data
+�           �       raids.dat
+�           �       random_sequences.dat
+�           �       
+�           +---datapacks
+�           +---DIM-1
+�           �   +---data
+�           �           raids.dat
+�           �           
+�           +---DIM1
+�           �   +---data
+�           �           raids_end.dat
+�           �           
+�           +---entities
+�           �       r.-1.-1.mca
+�           �       r.-1.0.mca
+�           �       r.0.-1.mca
+�           �       r.0.0.mca
+�           �       
+�           +---playerdata
+�           �       483a9f6c-d89c-3cd9-9ee4-92f25a76c0c5.dat
+�           �       8896e73a-aee7-316e-8768-fb46f8d5ace7.dat
+�           �       fa57a584-be0c-37cc-aa91-b7d78367c493.dat
+�           �       
+�           +---poi
+�           �       r.-1.-1.mca
+�           �       r.-1.0.mca
+�           �       r.0.-1.mca
+�           �       r.0.0.mca
+�           �       
+�           +---region
+�           �       r.-1.-1.mca
+�           �       r.-1.0.mca
+�           �       r.0.-1.mca
+�           �       r.0.0.mca
+�           �       
+�           +---stats
+�                   483a9f6c-d89c-3cd9-9ee4-92f25a76c0c5.json
+�                   8896e73a-aee7-316e-8768-fb46f8d5ace7.json
+�                   fa57a584-be0c-37cc-aa91-b7d78367c493.json
+�                   
++---src
+    �   AllSourcesCombined.txt
+    �   
+    +---client
+    �   +---java
+    �   �   +---com
+    �   �       +---imsooffline
+    �   �           +---client
+    �   +---resources
+    +---main
+    �   �   Plan.txt
+    �   �   
+    �   +---java
+    �   �   +---com
+    �   �       +---imsooffline
+    �   �           +---quantum
+    �   �               �   QuantumMod.java
+    �   �               �   
+    �   �               +---config
+    �   �               �   �   QuantumConfig.java
+    �   �               �   �   QuantumModMenuIntegration.java
+    �   �               �   �   QuantumOverlay.java
+    �   �               �   �   
+    �   �               �   +---gui
+    �   �               �           QuantumSettingsScreen.java
+    �   �               �           
+    �   �               +---engine
+    �   �               �   +---core
+    �   �               �   �       Engine.java
+    �   �               �   �       
+    �   �               �   +---render
+    �   �               �   �   +---pipeline
+    �   �               �   �   �       GPURenderer.java
+    �   �               �   �   �       
+    �   �               �   �   +---shader
+    �   �               �   �           ShaderLoader.java
+    �   �               �   �           
+    �   �               �   +---util
+    �   �               �   �       MathUtil.java
+    �   �               �   �       Vector3.java
+    �   �               �   �       
+    �   �               �   +---world
+    �   �               �           Chunk.java
+    �   �               �           ChunkManager.java
+    �   �               �           ChunkStorage.java
+    �   �               �           
+    �   �               +---mixin
+    �   �                       WorldRendererMixin.java
+    �   �                       
+    �   +---resources
+    �       �   fabric.mod.json
+    �       �   quantum.mixins.json
+    �       �   
+    �       +---assets
+    �           +---quantum
+    �               �   icon.png
+    �               �   
+    �               +---shader
+    �                   +---programs
+    �                       +---quantum
+    �                               build_meshlet.comp
+    �                               compact_draws.comp
+    �                               cull_cluster.comp
+    �                               hzb_build.comp
+    �                               reset_indirect.comp
+    �                               reset_instance.comp
+    �                               temporal.comp
+    �                               visibility.comp
+    �                               
+    +---test
+        +---java
+
+
+// ===== build\resources\main\assets\quantum\shader\programs\quantum\build_meshlet.comp =====
+#version 450 core
+#extension GL_KHR_shader_subgroup_ballot : require
+#extension GL_KHR_shader_subgroup_arithmetic : require
+
+layout(local_size_x = 8, local_size_y = 8, local_size_z = 8) in;
+
+// Constants matching Java limits (must be large enough)
+#define MAX_CLUSTERS 2000000
+#define MAX_MESHLETS 8000000
+
+// Input buffers
+layout(std430, binding = 0) buffer VoxelBuffer { uint voxels[]; };
+layout(std430, binding = 1) buffer PaletteBuffer { uint palettes[]; };
+layout(std430, binding = 2) buffer VertexBuffer { uint vertices[]; };
+layout(std430, binding = 3) buffer IndexBuffer { uint indices[]; };
+layout(std430, binding = 4) buffer ChunkInfo { ivec4 chunkInfo[]; };
+layout(std430, binding = 5) buffer ClusterBuffer {
+    vec4 clusterBounds[MAX_CLUSTERS];
+    uint clusterMeshletOffset[MAX_CLUSTERS];
+    uint clusterMeshletCount[MAX_CLUSTERS];
+};
+layout(std430, binding = 6) buffer MeshletCounter { uint meshletCounter; };
+layout(std430, binding = 7) buffer ClusterCounter { uint clusterCounter; };
+layout(std430, binding = 8) buffer DirtyQueue { uint dirtyIndices[]; };
+layout(std430, binding = 9) buffer DirtyFlags { uint dirty[]; };
+layout(std430, binding = 10) buffer QueueHead { uint head; };
+layout(std430, binding = 11) buffer QueueTail { uint tail; };
+layout(std430, binding = 12) buffer ChunkCoordToIndex { uint coordToIndex[]; };
+layout(std430, binding = 13) buffer MeshletMetaOut { uint metaOut[1 + MAX_MESHLETS * 6]; };
+
+uniform uint maxMeshlets;
+uniform uint maxClusters;
+uniform uint chunkCount;
+uniform uint maxDirtyChunks;
+uniform uvec3 chunkGridSize;
+uniform uvec3 worldMin;
+
+// Shared memory (global scope)
+shared uint localMeshletCounts[256];
+shared uint localMeshletPrefix[256];
+shared uint subgroupSums[32];
+shared uint chunkBlocks[4096];
+shared uint neighbourBoundary[8*8];
+
+// ----- Helper functions -----
+uint getBlockLocal(ivec3 localPos) {
+    uint idx = localPos.x + 16 * (localPos.y + 16 * localPos.z);
+    return chunkBlocks[idx];
+}
+
+uint getVoxelGlobal(uint baseVoxel, uint basePalette, uint localIdx) {
+    uint wordIdx = baseVoxel + (localIdx >> 2);
+    uint shift = (localIdx & 3) * 8;
+    uint paletteIdx = (voxels[wordIdx] >> shift) & 0xFFu;
+    return palettes[basePalette + paletteIdx];
+}
+
+uint getBlockGlobal(ivec3 worldPos) {
+    ivec3 chunkCoord = worldPos >> 4;
+    ivec3 localCoord = chunkCoord - ivec3(worldMin);
+    if (any(lessThan(localCoord, ivec3(0))) || any(greaterThanEqual(localCoord, chunkGridSize)))
+        return 0u;
+    uint linearChunk = localCoord.x * chunkGridSize.y * chunkGridSize.z +
+                       localCoord.y * chunkGridSize.z +
+                       localCoord.z;
+    if (linearChunk >= chunkCount) return 0u;
+    uint chunkIdx = coordToIndex[linearChunk];
+    if (chunkIdx >= chunkCount) return 0u;
+    int baseVoxel = chunkInfo[chunkIdx].w;
+    int basePalette = baseVoxel + 1024;
+    ivec3 local = worldPos & 15;
+    uint localIdx = local.x + 16 * (local.y + 16 * local.z);
+    return getVoxelGlobal(baseVoxel, basePalette, localIdx);
+}
+
+void emitRectangle(ivec3 chunkOrigin, int face, uint clusterId, uint localMeshletId, uint globalMeshletId,
+                   uint uStart, uint uEnd, uint vStart, uint vEnd, float wPos) {
+    uint baseVertex = globalMeshletId * 4;
+    uint baseIndex  = globalMeshletId * 3;
+    uint baseMeta   = 1 + globalMeshletId * 6;
+
+    int uAxis, vAxis, wAxis, sign;
+    if (face == 0) { uAxis=1; vAxis=2; wAxis=0; sign=1; }
+    else if (face == 1) { uAxis=1; vAxis=2; wAxis=0; sign=-1; }
+    else if (face == 2) { uAxis=0; vAxis=2; wAxis=1; sign=1; }
+    else if (face == 3) { uAxis=0; vAxis=2; wAxis=1; sign=-1; }
+    else if (face == 4) { uAxis=0; vAxis=1; wAxis=2; sign=1; }
+    else { uAxis=0; vAxis=1; wAxis=2; sign=-1; }
+
+    vec3 origin = vec3(chunkOrigin);
+    vec3 localCorners[4];
+    localCorners[0] = vec3(float(uStart), float(vStart), wPos);
+    localCorners[1] = vec3(float(uEnd),   float(vStart), wPos);
+    localCorners[2] = vec3(float(uStart), float(vEnd),   wPos);
+    localCorners[3] = vec3(float(uEnd),   float(vEnd),   wPos);
+
+    vec3 world[4];
+    for (int i=0; i<4; i++) {
+        world[i][uAxis] = origin[uAxis] + localCorners[i].x;
+        world[i][vAxis] = origin[vAxis] + localCorners[i].y;
+        world[i][wAxis] = origin[wAxis] + localCorners[i].z;
+    }
+
+    for (int i=0; i<4; i++) {
+        uint outIdx = baseVertex + i;
+        vertices[outIdx*3+0] = floatBitsToUint(world[i].x);
+        vertices[outIdx*3+1] = floatBitsToUint(world[i].y);
+        vertices[outIdx*3+2] = floatBitsToUint(world[i].z);
+    }
+
+    uint i0=baseVertex+0, i1=baseVertex+1, i2=baseVertex+2, i3=baseVertex+3;
+    indices[baseIndex+0] = (i1<<16) | i0;
+    indices[baseIndex+1] = (i2<<16) | i2;
+    indices[baseIndex+2] = (i3<<16) | i1;
+
+    vec3 center = (world[0]+world[1]+world[2]+world[3]) * 0.25;
+    float radius = length(world[0] - center);
+    metaOut[baseMeta+0] = floatBitsToUint(center.x);
+    metaOut[baseMeta+1] = floatBitsToUint(center.y);
+    metaOut[baseMeta+2] = floatBitsToUint(center.z);
+    metaOut[baseMeta+3] = floatBitsToUint(radius);
+    metaOut[baseMeta+4] = globalMeshletId;
+    metaOut[baseMeta+5] = 0;
+
+    if (localMeshletId == 0) {
+        clusterMeshletOffset[clusterId] = globalMeshletId;
+    }
+}
+
+void main() {
+    // Consume a dirty chunk
+    uint chunkIdx = 0xFFFFFFFFu;
+    bool gotChunk = false;
+    uint currentTail = atomicAdd(tail, 1);
+    uint currentHead = head;
+    if (currentTail < currentHead) {
+        uint idx = currentTail % maxDirtyChunks;
+        chunkIdx = dirtyIndices[idx];
+        if (chunkIdx < chunkCount && dirty[chunkIdx] != 0u) gotChunk = true;
+    } else {
+        atomicAdd(tail, -1);
+        return;
+    }
+    if (!gotChunk) return;
+
+    ivec4 info = chunkInfo[chunkIdx];
+    ivec3 chunkOrigin = info.xyz;
+    int baseVoxel = info.w;
+    int basePalette = baseVoxel + 1024;
+
+    // Load entire chunk into shared memory
+    for (uint i = gl_LocalInvocationIndex; i < 4096; i += 256) {
+        uint paletteIdx = getVoxelGlobal(baseVoxel, basePalette, i);
+        chunkBlocks[i] = palettes[basePalette + paletteIdx];
+    }
+    barrier();
+
+    // Each thread handles one cluster (2x2x2 per chunk)
+    ivec3 clusterCoord = ivec3(gl_GlobalInvocationID.xyz) % 2;
+    if (any(greaterThanEqual(clusterCoord, ivec3(2)))) return;
+    ivec3 clusterMin = clusterCoord * 8;
+    ivec3 clusterMax = clusterMin + 8;
+
+    // First pass: count rectangle runs
+    uint localCount = 0;
+    for (int face = 0; face < 6; face++) {
+        int uAxis, vAxis, wAxis, sign;
+        if (face == 0) { uAxis=1; vAxis=2; wAxis=0; sign=1; }
+        else if (face == 1) { uAxis=1; vAxis=2; wAxis=0; sign=-1; }
+        else if (face == 2) { uAxis=0; vAxis=2; wAxis=1; sign=1; }
+        else if (face == 3) { uAxis=0; vAxis=2; wAxis=1; sign=-1; }
+        else if (face == 4) { uAxis=0; vAxis=1; wAxis=2; sign=1; }
+        else { uAxis=0; vAxis=1; wAxis=2; sign=-1; }
+
+        for (int w = 0; w < 8; w++) {
+            float wPos = (sign == 1) ? float(w + 1) : float(w);
+            if (gl_LocalInvocationIndex == 0) {
+                for (int du = 0; du < 8; du++) {
+                    for (int dv = 0; dv < 8; dv++) {
+                        ivec3 localPos = clusterMin + ivec3(du, dv, w);
+                        ivec3 worldPos = chunkOrigin * 16 + localPos;
+                        ivec3 offset = ivec3(0);
+                        offset[wAxis] = sign;
+                        ivec3 neighbourWorld = worldPos + offset;
+                        uint nid = getBlockGlobal(neighbourWorld);
+                        neighbourBoundary[du*8 + dv] = nid;
+                    }
+                }
+            }
+            barrier();
+
+            uint u = gl_GlobalInvocationID.x;
+            uint v = gl_GlobalInvocationID.y;
+            if (u >= 8 || v >= 8) continue;
+
+            ivec3 localPos = clusterMin + ivec3(u, v, w);
+            uint blockId = getBlockLocal(localPos);
+            if (blockId == 0u) continue;
+
+            uint neighbourId = neighbourBoundary[u*8 + v];
+            if (neighbourId != 0u) continue;
+
+            bool startRun = true;
+            if (u > 0) {
+                ivec3 prevLocal = clusterMin + ivec3(u-1, v, w);
+                uint prevBlock = getBlockLocal(prevLocal);
+                uint prevNeighbour = neighbourBoundary[(u-1)*8 + v];
+                if (prevBlock == blockId && prevNeighbour == 0u) {
+                    startRun = false;
+                }
+            }
+            if (startRun) localCount++;
+        }
+    }
+
+    // Subgroup prefix sum
+    uint subgroupOffset = subgroupExclusiveAdd(localCount);
+    uint subgroupTotal = subgroupAdd(localCount);
+    uint localIdx = gl_LocalInvocationIndex;
+    uint subgroupIdx = gl_SubgroupID;
+    uint subgroupsPerWorkgroup = 256 / gl_SubgroupSize;
+
+    if (subgroupIdx == 0) {
+        subgroupSums[gl_SubgroupInvocationID] = subgroupTotal;
+    }
+    barrier();
+    uint groupPrefix = 0;
+    for (uint i = 0; i < subgroupsPerWorkgroup; i++) {
+        if (subgroupIdx > i) groupPrefix += subgroupSums[i];
+    }
+    uint clusterMeshletStart = groupPrefix + subgroupOffset;
+    uint clusterTotal = groupPrefix + subgroupTotal;
+
+    // Reserve global meshlet range
+    uint globalMeshletBase = 0;
+    bool overflow = false;
+    uint clusterId = 0xFFFFFFFFu;
+    if (clusterTotal > 0) {
+        globalMeshletBase = atomicAdd(meshletCounter, clusterTotal);
+        if (globalMeshletBase + clusterTotal >= maxMeshlets) {
+            atomicAdd(meshletCounter, -int(clusterTotal));
+            overflow = true;
+        } else {
+            clusterId = atomicAdd(clusterCounter, 1);
+            if (clusterId < maxClusters) {
+                vec3 clusterWorldMin = vec3(chunkOrigin * 16 + clusterMin);
+                vec3 clusterWorldMax = vec3(chunkOrigin * 16 + clusterMax);
+                vec3 center = (clusterWorldMin + clusterWorldMax) * 0.5;
+                float radius = length(clusterWorldMax - center);
+                clusterBounds[clusterId] = vec4(center, radius);
+                clusterMeshletOffset[clusterId] = globalMeshletBase;
+                clusterMeshletCount[clusterId] = clusterTotal;
+            }
+        }
+    }
+
+    // Second pass: emit rectangles
+    if (!overflow && clusterTotal > 0) {
+        uint emitted = 0;
+        for (int face = 0; face < 6; face++) {
+            int uAxis, vAxis, wAxis, sign;
+            if (face == 0) { uAxis=1; vAxis=2; wAxis=0; sign=1; }
+            else if (face == 1) { uAxis=1; vAxis=2; wAxis=0; sign=-1; }
+            else if (face == 2) { uAxis=0; vAxis=2; wAxis=1; sign=1; }
+            else if (face == 3) { uAxis=0; vAxis=2; wAxis=1; sign=-1; }
+            else if (face == 4) { uAxis=0; vAxis=1; wAxis=2; sign=1; }
+            else { uAxis=0; vAxis=1; wAxis=2; sign=-1; }
+
+            for (int w = 0; w < 8; w++) {
+                float wPos = (sign == 1) ? float(w + 1) : float(w);
+                if (gl_LocalInvocationIndex == 0) {
+                    for (int du = 0; du < 8; du++) {
+                        for (int dv = 0; dv < 8; dv++) {
+                            ivec3 localPos = clusterMin + ivec3(du, dv, w);
+                            ivec3 worldPos = chunkOrigin * 16 + localPos;
+                            ivec3 offset = ivec3(0);
+                            offset[wAxis] = sign;
+                            ivec3 neighbourWorld = worldPos + offset;
+                            uint nid = getBlockGlobal(neighbourWorld);
+                            neighbourBoundary[du*8 + dv] = nid;
+                        }
+                    }
+                }
+                barrier();
+
+                uint u = gl_GlobalInvocationID.x;
+                uint v = gl_GlobalInvocationID.y;
+                if (u >= 8 || v >= 8) continue;
+
+                ivec3 localPos = clusterMin + ivec3(u, v, w);
+                uint blockId = getBlockLocal(localPos);
+                if (blockId == 0u) continue;
+
+                uint neighbourId = neighbourBoundary[u*8 + v];
+                if (neighbourId != 0u) continue;
+
+                bool startRun = true;
+                if (u > 0) {
+                    ivec3 prevLocal = clusterMin + ivec3(u-1, v, w);
+                    uint prevBlock = getBlockLocal(prevLocal);
+                    uint prevNeighbour = neighbourBoundary[(u-1)*8 + v];
+                    if (prevBlock == blockId && prevNeighbour == 0u) {
+                        startRun = false;
+                    }
+                }
+                if (startRun) {
+                    uint endU = u;
+                    while (endU+1 < 8) {
+                        ivec3 nextLocal = clusterMin + ivec3(endU+1, v, w);
+                        uint nextBlock = getBlockLocal(nextLocal);
+                        uint nextNeighbour = neighbourBoundary[(endU+1)*8 + v];
+                        if (nextBlock == blockId && nextNeighbour == 0u) {
+                            endU++;
+                        } else {
+                            break;
+                        }
+                    }
+                    uint localMeshletId = clusterMeshletStart + emitted;
+                    uint globalMeshletId = globalMeshletBase + localMeshletId;
+                    emitRectangle(chunkOrigin, face, clusterId, localMeshletId, globalMeshletId,
+                                  u, endU+1, v, v+1, wPos);
+                    emitted++;
+                }
+            }
+        }
+    }
+
+    if (gl_LocalInvocationIndex == 0 && !overflow) {
+        dirty[chunkIdx] = 0u;
+    }
+}
+
+
+// ===== build\resources\main\assets\quantum\shader\programs\quantum\compact_draws.comp =====
+#version 450 core
+#extension GL_KHR_shader_subgroup_ballot : require
+#extension GL_KHR_shader_subgroup_arithmetic : require
+
+layout(local_size_x = 256) in;
+
+// Input: sparse indirect commands (5 uints per meshlet)
+layout(std430, binding = 0) readonly buffer InputCommands {
+    uint inCmds[];   // per meshlet: indexCount, instanceCount, firstIndex, baseVertex, baseInstance
+};
+
+// Output: compacted indirect commands (same layout)
+layout(std430, binding = 1) buffer OutputCommands {
+    uint outCmds[];
+};
+
+// Output: number of visible meshlets (draw count)
+layout(std430, binding = 2) buffer DrawCount {
+    uint drawCount;
+};
+
+// Input: total meshlet count (max bound)
+layout(std430, binding = 3) buffer MeshletCounter {
+    uint meshletCount;
+};
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= meshletCount) return;
+
+    uint base = idx * 5;
+    uint visible = inCmds[base + 1];   // instanceCount (0 or 1 after culling)
+
+    // Use subgroup prefix sum to compute output index for visible draws
+    uint prefix = subgroupExclusiveAdd(visible);
+    uint total = subgroupAdd(visible);
+
+    if (visible != 0u) {
+        uint outIdx = prefix;
+        uint outBase = outIdx * 5;
+        // Copy the whole command (5 uints)
+        outCmds[outBase + 0] = inCmds[base + 0];
+        outCmds[outBase + 1] = inCmds[base + 1];
+        outCmds[outBase + 2] = inCmds[base + 2];
+        outCmds[outBase + 3] = inCmds[base + 3];
+        outCmds[outBase + 4] = inCmds[base + 4];
+    }
+
+    // Only the first thread in each subgroup adds the subgroup total to the global draw count
+    if (gl_SubgroupInvocationID == 0u) {
+        atomicAdd(drawCount, total);
+    }
+}
+
+
+// ===== build\resources\main\assets\quantum\shader\programs\quantum\cull_cluster.comp =====
+#version 450 core
+layout(local_size_x = 256) in;
+
+layout(std430, binding = 0) readonly buffer ClusterBuffer {
+    vec4 bounds[];
+    uint offset[];
+    uint count[];
+};
+layout(std430, binding = 1) buffer IndirectBuffer {
+    uint commands[];
+};
+layout(std140, binding = 0) uniform Camera {
+    mat4 viewProj;
+    mat4 prevViewProj;
+    vec4 camPos;
+    vec4 params;
+};
+layout(std430, binding = 2) buffer ClusterCounter { uint clusterCount; };
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= clusterCount) return;
+
+    vec4 centerClip = viewProj * vec4(bounds[idx].xyz, 1.0);
+    float radius = bounds[idx].w;
+    float radiusClip = radius * length(viewProj[0].xyz);
+    bool inside = centerClip.w > 0.0 &&
+                  abs(centerClip.x) <= centerClip.w + radiusClip &&
+                  abs(centerClip.y) <= centerClip.w + radiusClip &&
+                  centerClip.z + radiusClip >= 0.0 &&
+                  centerClip.z - radiusClip <= centerClip.w;
+
+    uint firstMeshlet = offset[idx];
+    uint meshletCount = count[idx];
+    if (!inside) {
+        for (uint i = 0; i < meshletCount; i++) {
+            uint cmdBase = (firstMeshlet + i) * 5;
+            commands[cmdBase + 1] = 0u;
+        }
+    }
+}
+
+
+// ===== build\resources\main\assets\quantum\shader\programs\quantum\hzb_build.comp =====
+#version 450 core
+layout(local_size_x = 8, local_size_y = 8) in;
+layout(binding = 0, r32f) readonly uniform image2D srcDepth;
+layout(binding = 1, r32f) writeonly uniform image2D dstDepth;
+void main() {
+    ivec2 p = ivec2(gl_GlobalInvocationID.xy);
+    ivec2 s = p * 2;
+    float d0 = imageLoad(srcDepth, s).r;
+    float d1 = imageLoad(srcDepth, s + ivec2(1,0)).r;
+    float d2 = imageLoad(srcDepth, s + ivec2(0,1)).r;
+    float d3 = imageLoad(srcDepth, s + ivec2(1,1)).r;
+    float maxDepth = max(max(d0, d1), max(d2, d3));
+    imageStore(dstDepth, p, vec4(maxDepth));
+}
+
+
+// ===== build\resources\main\assets\quantum\shader\programs\quantum\reset_indirect.comp =====
+#version 450 core
+layout(local_size_x = 256) in;
+
+layout(std430, binding = 0) buffer IndirectBuffer {
+    uint commands[]; // 5 uints per command: indexCount, instanceCount, firstIndex, baseVertex, baseInstance
+};
+
+uniform uint maxMeshlets;
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= maxMeshlets) return;
+    uint base = idx * 5;
+    commands[base + 0] = 6u;   // indexCount (6 indices per quad)
+    commands[base + 1] = 0u;   // instanceCount (culled by default)
+    commands[base + 2] = 0u;   // firstIndex (will be overwritten by meshlet builder)
+    commands[base + 3] = 0u;   // baseVertex
+    commands[base + 4] = 0u;   // baseInstance
+}
+
+
+// ===== build\resources\main\assets\quantum\shader\programs\quantum\reset_instance.comp =====
+#version 450 core
+layout(local_size_x = 256) in;
+
+layout(std430, binding = 0) buffer IndirectBuffer {
+    uint commands[];   // 5 uints per command: indexCount, instanceCount, firstIndex, baseVertex, baseInstance
+};
+
+uniform uint meshletCount;
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= meshletCount) return;
+    uint base = idx * 5;
+    commands[base + 1] = 0;   // set instanceCount to 0
+}
+
+
+// ===== build\resources\main\assets\quantum\shader\programs\quantum\temporal.comp =====
+#version 450 core
+#extension GL_KHR_shader_subgroup_ballot : require
+
+layout(local_size_x = 256) in;
+
+layout(std430, binding = 0) buffer PrevVisible { uint prev[]; };
+layout(std430, binding = 1) buffer CurVisible { uint cur[]; };
+layout(std140, binding = 0) uniform Camera {
+    mat4 viewProj;
+    mat4 dummy; // not used
+    vec4 camPos;
+    vec4 params;
+};
+layout(std140, binding = 1) uniform PrevCamera {
+    mat4 prevViewProj;
+    vec3 prevCamPos;
+    float padding;
+};
+layout(std430, binding = 2) buffer MeshletMetaBuffer {
+    vec4 bounds[];
+    uint pageId[];
+    uint lod[];
+    uint material[];
+    uint flags[];
+};
+layout(std430, binding = 3) buffer MeshletCounter { uint meshletCount; };
+uniform sampler2D hizTex;
+
+shared uint temp[256];
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= meshletCount) return;
+
+    uint meshletId = prev[idx];
+    uint visible = 0;
+    if (meshletId != 0xFFFFFFFF && meshletId < meshletCount) {
+        vec4 curClip = viewProj * vec4(bounds[meshletId].xyz, 1.0);
+        bool inside = curClip.w > 0.0 && abs(curClip.x) <= curClip.w && abs(curClip.y) <= curClip.w && curClip.z >= 0.0 && curClip.z <= curClip.w;
+        if (inside) {
+            vec2 screenMin = (curClip.xy / curClip.w) * 0.5 + 0.5;
+            vec2 screenMax = screenMin;
+            float radiusSS = bounds[meshletId].w / curClip.w * params.z;
+            screenMin -= radiusSS;
+            screenMax += radiusSS;
+            screenMin = clamp(screenMin, 0.0, 1.0);
+            screenMax = clamp(screenMax, 0.0, 1.0);
+            vec2 size = screenMax - screenMin;
+            float maxSize = max(size.x, size.y);
+            int mip = int(ceil(log2(1.0 / maxSize)));
+            mip = clamp(mip, 0, textureQueryLevels(hizTex) - 1);
+            ivec2 hizSize = textureSize(hizTex, mip);
+            vec2 uv = (screenMin + screenMax) * 0.5;
+            float depthSample = texelFetch(hizTex, ivec2(uv * hizSize), mip).r;
+            inside = (curClip.z / curClip.w) < depthSample;
+        }
+        visible = inside ? 1u : 0u;
+    }
+
+    // Prefix sum (same as before)
+    uint localIdx = gl_LocalInvocationID.x;
+    uint subgroupPrefix = subgroupExclusiveAdd(visible);
+    temp[localIdx] = visible;
+    barrier();
+    for (uint stride = 1; stride < 256; stride <<= 1) {
+        uint index = (localIdx + 1) * stride * 2 - 1;
+        if (index < 256) temp[index] += temp[index - stride];
+        barrier();
+    }
+    uint groupTotal = temp[255];
+    uint groupPrefix = (localIdx > 0) ? temp[localIdx - 1] : 0;
+    uint globalPrefix = groupPrefix + subgroupPrefix;
+
+    if (visible == 1) {
+        cur[globalPrefix] = meshletId;
+    }
+    if (idx == 0) cur[0] = groupTotal;
+}
+
+
+// ===== build\resources\main\assets\quantum\shader\programs\quantum\visibility.comp =====
+#version 450 core
+layout(local_size_x = 256) in;
+
+struct MeshletMeta {
+    vec4 bounds;
+    uint pageId;
+    uint lod;
+    uint material;
+    uint flags;
+};
+
+layout(std430, binding = 0) readonly buffer MeshletMetaBuffer { MeshletMeta meshlets[]; };
+layout(std430, binding = 1) buffer IndirectBuffer {
+    uint commands[];
+};
+layout(std140, binding = 0) uniform Camera {
+    mat4 viewProj;
+    mat4 prevViewProj;
+    vec4 camPos;
+    vec4 params;
+};
+layout(std430, binding = 2) buffer MeshletCounter { uint meshletCount; };
+uniform sampler2D hizTex;
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= meshletCount) return;
+
+    uint base = idx * 5;
+    if (commands[base + 1] == 0u) return;
+
+    MeshletMeta m = meshlets[idx];
+    vec4 centerClip = viewProj * vec4(m.bounds.xyz, 1.0);
+    bool inside = centerClip.w > 0.0 &&
+                  abs(centerClip.x) <= centerClip.w &&
+                  abs(centerClip.y) <= centerClip.w &&
+                  centerClip.z >= 0.0 &&
+                  centerClip.z <= centerClip.w;
+
+    uint visible = 0;
+    if (inside) {
+        vec2 screenCenter = (centerClip.xy / centerClip.w) * 0.5 + 0.5;
+        float radiusSS = m.bounds.w / centerClip.w * params.z;
+        vec2 screenMin = screenCenter - radiusSS;
+        vec2 screenMax = screenCenter + radiusSS;
+        screenMin = clamp(screenMin, 0.0, 1.0);
+        screenMax = clamp(screenMax, 0.0, 1.0);
+        vec2 size = screenMax - screenMin;
+        float maxSize = max(size.x, size.y);
+        int mip = int(ceil(log2(1.0 / maxSize)));
+        mip = clamp(mip, 0, textureQueryLevels(hizTex) - 1);
+        ivec2 hizSize = textureSize(hizTex, mip);
+        vec2 uv = (screenMin + screenMax) * 0.5;
+        float occluderDepth = texelFetch(hizTex, ivec2(uv * hizSize), mip).r;
+        if ((centerClip.z / centerClip.w) < occluderDepth) {
+            visible = 1u;
+        }
+    }
+
+    commands[base + 1] = visible;
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\config\gui\QuantumSettingsScreen.java =====
+package com.imsooffline.quantum.config.gui;
+
+import com.imsooffline.quantum.config.QuantumConfig;
+import com.imsooffline.quantum.engine.render.pipeline.GPURenderer;
+import me.shedaniel.clothconfig2.api.ConfigBuilder;
+import me.shedaniel.clothconfig2.api.ConfigCategory;
+import me.shedaniel.clothconfig2.api.ConfigEntryBuilder;
+import net.minecraft.client.gui.screen.Screen;
+import net.minecraft.text.Text;
+
+public class QuantumSettingsScreen {
+    public static Screen create(Screen parent) {
+        QuantumConfig config = QuantumConfig.load();
+        ConfigBuilder builder = ConfigBuilder.create()
+                .setParentScreen(parent)
+                .setTitle(Text.literal("Quantum Video Settings"))
+                .setSavingRunnable(() -> {
+                    config.save();
+                    GPURenderer.getInstance().applyConfig(config);
+                });
+
+        ConfigEntryBuilder entryBuilder = ConfigEntryBuilder.create();
+
+        // ========== Tab: General ==========
+        ConfigCategory general = builder.getOrCreateCategory(Text.literal("General"));
+        general.addEntry(entryBuilder.startBooleanToggle(Text.literal("Enable Quantum"), config.enableQuantum)
+                .setDefaultValue(true)
+                .setSaveConsumer(val -> config.enableQuantum = val)
+                .setTooltip(Text.literal("Completely enable/disable Quantum rendering"))
+                .build());
+        general.addEntry(entryBuilder.startBooleanToggle(Text.literal("Show Debug Overlay"), config.showDebugOverlay)
+                .setDefaultValue(false)
+                .setSaveConsumer(val -> config.showDebugOverlay = val)
+                .setTooltip(Text.literal("Displays meshlet count, cluster count, and frame time"))
+                .build());
+        general.addEntry(entryBuilder.startIntSlider(Text.literal("Render Distance"), config.renderDistance, 4, 32)
+                .setDefaultValue(12)
+                .setSaveConsumer(val -> config.renderDistance = val)
+                .setTooltip(Text.literal("Number of chunks loaded in each direction"))
+                .build());
+
+        // ----- Preset Profiles (dropdown instead of buttons) -----
+        general.addEntry(entryBuilder.startEnumSelector(Text.literal("Preset"), PresetOption.class, PresetOption.BALANCED)
+                .setDefaultValue(PresetOption.BALANCED)
+                .setSaveConsumer(selected -> {
+                    switch (selected) {
+                        case PERFORMANCE:
+                            config.applyPreset("performance");
+                            break;
+                        case BALANCED:
+                            config.applyPreset("balanced");
+                            break;
+                        case EXTREME:
+                            config.applyPreset("extreme");
+                            break;
+                    }
+                })
+                .setTooltip(Text.literal("Quickly apply a pre‑configured set of optimised values"))
+                .build());
+
+        // ========== Tab: Performance ==========
+        ConfigCategory perf = builder.getOrCreateCategory(Text.literal("Performance"));
+        perf.addEntry(entryBuilder.startIntField(Text.literal("Max Meshlets"), config.maxMeshlets)
+                .setDefaultValue(8_000_000)
+                .setMin(500_000)
+                .setMax(20_000_000)
+                .setSaveConsumer(val -> config.maxMeshlets = val)
+                .setTooltip(Text.literal("Maximum number of meshlets (quads) allocated. Increase if geometry is missing."))
+                .build());
+        perf.addEntry(entryBuilder.startIntField(Text.literal("Max Clusters"), config.maxClusters)
+                .setDefaultValue(2_000_000)
+                .setMin(200_000)
+                .setMax(5_000_000)
+                .setSaveConsumer(val -> config.maxClusters = val)
+                .build());
+        perf.addEntry(entryBuilder.startIntField(Text.literal("Dirty Chunk Queue Size"), config.maxDirtyChunks)
+                .setDefaultValue(65536)
+                .setMin(8192)
+                .setMax(262144)
+                .setSaveConsumer(val -> config.maxDirtyChunks = val)
+                .build());
+
+        // ========== Tab: GPU Pipeline ==========
+        ConfigCategory gpu = builder.getOrCreateCategory(Text.literal("GPU Pipeline"));
+        gpu.addEntry(entryBuilder.startBooleanToggle(Text.literal("Compute Shader Meshing"), config.useComputeShaderMeshing)
+                .setDefaultValue(true)
+                .setSaveConsumer(val -> config.useComputeShaderMeshing = val)
+                .setTooltip(Text.literal("Generate meshlets directly on GPU (always required for Quantum)"))
+                .build());
+        gpu.addEntry(entryBuilder.startBooleanToggle(Text.literal("Hi‑Z Occlusion Culling"), config.useHiZOcclusion)
+                .setDefaultValue(true)
+                .setSaveConsumer(val -> config.useHiZOcclusion = val)
+                .setTooltip(Text.literal("Use hierarchical depth buffer to cull occluded meshlets"))
+                .build());
+        gpu.addEntry(entryBuilder.startBooleanToggle(Text.literal("Temporal Reprojection"), config.useTemporalReprojection)
+                .setDefaultValue(true)
+                .setSaveConsumer(val -> config.useTemporalReprojection = val)
+                .setTooltip(Text.literal("Reuse visibility from previous frame for stability"))
+                .build());
+
+        // ========== Tab: Culling ==========
+        ConfigCategory cull = builder.getOrCreateCategory(Text.literal("Culling"));
+        cull.addEntry(entryBuilder.startFloatField(Text.literal("Occlusion Radius Scale"), config.occlusionRadiusScale)
+                .setDefaultValue(1.0f)
+                .setMin(0.5f)
+                .setMax(2.0f)
+                .setSaveConsumer(val -> config.occlusionRadiusScale = val)
+                .setTooltip(Text.literal("Scale factor for Hi‑Z radius (larger = more aggressive culling)"))
+                .build());
+        cull.addEntry(entryBuilder.startFloatField(Text.literal("Hi‑Z Depth Bias"), config.hiZDepthBias)
+                .setDefaultValue(0.001f)
+                .setMin(0.0f)
+                .setMax(0.01f)
+                .setSaveConsumer(val -> config.hiZDepthBias = val)
+                .setTooltip(Text.literal("Adds bias to depth comparison to reduce flickering"))
+                .build());
+
+        // ========== Tab: LOD ==========
+        ConfigCategory lod = builder.getOrCreateCategory(Text.literal("Level of Detail"));
+        lod.addEntry(entryBuilder.startBooleanToggle(Text.literal("Enable LOD"), config.enableLOD)
+                .setDefaultValue(true)
+                .setSaveConsumer(val -> config.enableLOD = val)
+                .build());
+        lod.addEntry(entryBuilder.startIntField(Text.literal("LOD0 Distance (8³ clusters)"), config.lod0Distance)
+                .setDefaultValue(32)
+                .setMin(16)
+                .setMax(128)
+                .setSaveConsumer(val -> config.lod0Distance = val)
+                .build());
+        lod.addEntry(entryBuilder.startIntField(Text.literal("LOD1 Distance (16³ clusters)"), config.lod1Distance)
+                .setDefaultValue(64)
+                .setMin(32)
+                .setMax(256)
+                .setSaveConsumer(val -> config.lod1Distance = val)
+                .build());
+        lod.addEntry(entryBuilder.startIntField(Text.literal("LOD2 Distance (32³ clusters)"), config.lod2Distance)
+                .setDefaultValue(128)
+                .setMin(64)
+                .setMax(512)
+                .setSaveConsumer(val -> config.lod2Distance = val)
+                .build());
+
+        // ========== Tab: Advanced ==========
+        ConfigCategory adv = builder.getOrCreateCategory(Text.literal("Advanced"));
+        adv.addEntry(entryBuilder.startIntField(Text.literal("Subgroup Size (override)"), config.subgroupSize)
+                .setDefaultValue(32)
+                .setMin(16)
+                .setMax(64)
+                .setSaveConsumer(val -> config.subgroupSize = val)
+                .setTooltip(Text.literal("Leave 0 to auto-detect. Only change if you know what you're doing."))
+                .build());
+        adv.addEntry(entryBuilder.startBooleanToggle(Text.literal("Wireframe Mode"), config.wireframeMode)
+                .setDefaultValue(false)
+                .setSaveConsumer(val -> config.wireframeMode = val)
+                .setTooltip(Text.literal("Render meshlets as wireframe (debugging)"))
+                .build());
+
+        return builder.build();
+    }
+
+    // Enum for preset dropdown
+    private enum PresetOption {
+        PERFORMANCE("Performance"),
+        BALANCED("Balanced"),
+        EXTREME("Extreme");
+
+        private final String name;
+
+        PresetOption(String name) { this.name = name; }
+
+        @Override
+        public String toString() { return name; }
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\config\QuantumConfig.java =====
+package com.imsooffline.quantum.config;
+
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
+import net.fabricmc.loader.api.FabricLoader;
+
+import java.io.*;
+import java.nio.file.Path;
+
+public class QuantumConfig {
+    private static final Path CONFIG_PATH = FabricLoader.getInstance().getConfigDir().resolve("quantum.json");
+    private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
+
+    public boolean enableQuantum = true;
+    public boolean showDebugOverlay = false;
+    public int renderDistance = 12;
+
+    public int maxMeshlets = 8_000_000;
+    public int maxClusters = 2_000_000;
+    public int maxDirtyChunks = 65536;
+
+    public boolean useComputeShaderMeshing = true;
+    public boolean useHiZOcclusion = true;          // <-- correct name
+    public boolean useTemporalReprojection = true;  // <-- correct name
+    public int subgroupSize = 32;
+
+    public boolean enableFrustumCulling = true;
+    public boolean enableClusterCulling = true;
+    public float occlusionRadiusScale = 1.0f;
+    public float hiZDepthBias = 0.001f;
+
+    public boolean enableLOD = true;
+    public int lod0Distance = 32;
+    public int lod1Distance = 64;
+    public int lod2Distance = 128;
+    public int clusterSizeLOD0 = 8;
+    public int clusterSizeLOD1 = 16;
+    public int clusterSizeLOD2 = 32;
+
+    public float temporalBlendFactor = 0.9f;
+    public boolean useSubgroupBallot = true;
+
+    public boolean logMeshletCount = false;
+    public boolean wireframeMode = false;
+
+    public static QuantumConfig load() {
+        if (CONFIG_PATH.toFile().exists()) {
+            try (Reader reader = new FileReader(CONFIG_PATH.toFile())) {
+                return GSON.fromJson(reader, QuantumConfig.class);
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        }
+        return new QuantumConfig();
+    }
+
+    public void save() {
+        try (Writer writer = new FileWriter(CONFIG_PATH.toFile())) {
+            GSON.toJson(this, writer);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+
+    public void applyPreset(String preset) {
+        switch (preset) {
+            case "performance":
+                maxMeshlets = 4_000_000;
+                maxClusters = 1_000_000;
+                useHiZOcclusion = true;
+                useTemporalReprojection = false;
+                enableLOD = true;
+                lod0Distance = 24;
+                lod1Distance = 48;
+                lod2Distance = 96;
+                occlusionRadiusScale = 1.2f;
+                break;
+            case "balanced":
+                maxMeshlets = 8_000_000;
+                maxClusters = 2_000_000;
+                useHiZOcclusion = true;
+                useTemporalReprojection = true;
+                enableLOD = true;
+                lod0Distance = 32;
+                lod1Distance = 64;
+                lod2Distance = 128;
+                occlusionRadiusScale = 1.0f;
+                break;
+            case "extreme":
+                maxMeshlets = 16_000_000;
+                maxClusters = 4_000_000;
+                useHiZOcclusion = true;
+                useTemporalReprojection = true;
+                enableLOD = true;
+                lod0Distance = 48;
+                lod1Distance = 96;
+                lod2Distance = 192;
+                occlusionRadiusScale = 0.8f;
+                break;
+        }
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\config\QuantumModMenuIntegration.java =====
+package com.imsooffline.quantum.config;
+
+import com.imsooffline.quantum.config.gui.QuantumSettingsScreen;   // fixed import
+import com.terraformersmc.modmenu.api.ConfigScreenFactory;
+import com.terraformersmc.modmenu.api.ModMenuApi;
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+
+@Environment(EnvType.CLIENT)
+public class QuantumModMenuIntegration implements ModMenuApi {
+    @Override
+    public ConfigScreenFactory<?> getModConfigScreenFactory() {
+        return parent -> QuantumSettingsScreen.create(parent);
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\config\QuantumOverlay.java =====
+package com.imsooffline.quantum.config;
+
+import com.imsooffline.quantum.config.QuantumConfig;
+import com.imsooffline.quantum.engine.render.pipeline.GPURenderer;
+import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.gui.DrawContext;
+
+public class QuantumOverlay implements HudRenderCallback {
+    @Override
+    public void onHudRender(DrawContext context, float tickDelta) {   // changed from render to onHudRender
+        QuantumConfig config = QuantumConfig.load();
+        if (!config.showDebugOverlay) return;
+
+        GPURenderer renderer = GPURenderer.getInstance();
+        if (renderer == null) return;
+
+        int meshletCount = renderer.getTotalMeshlets();
+        int clusterCount = renderer.getClusterCount();
+        long frameTimeNanos = renderer.getLastFrameTime();
+
+        String text = String.format("Quantum: %d meshlets | %d clusters | %.2f ms",
+                meshletCount, clusterCount, frameTimeNanos / 1_000_000.0);
+        context.drawText(MinecraftClient.getInstance().textRenderer, text, 5, 5, 0xFFFFFF, true);
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\engine\core\Engine.java =====
+package com.imsooffline.quantum.engine.core;
+
+import com.imsooffline.quantum.config.QuantumOverlay;
+import com.imsooffline.quantum.engine.render.pipeline.GPURenderer;
+import com.imsooffline.quantum.engine.world.ChunkManager;
+import com.imsooffline.quantum.engine.world.ChunkStorage;
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.render.Camera;
+import net.minecraft.util.math.Vec3d;
+import org.lwjgl.opengl.GL;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import static org.lwjgl.opengl.GL11.GL_VERSION;
+import static org.lwjgl.opengl.GL11.glGetString;
+
+public class Engine {
+    private static final Logger LOGGER = LoggerFactory.getLogger(Engine.class);
+    private static Engine instance;
+    private GPURenderer renderer;
+    private ChunkStorage chunkStorage;
+    private ChunkManager chunkManager;
+    private boolean initialized = false;
+
+    private Engine() {
+        MinecraftClient mc = MinecraftClient.getInstance();
+        if (mc.getWindow() == null || mc.getWindow().getHandle() == 0)
+            throw new IllegalStateException("No GL context");
+        GL.createCapabilities();
+        LOGGER.info("OpenGL: {}", glGetString(GL_VERSION));
+
+        if (!GL.getCapabilities().GL_ARB_compute_shader || !GL.getCapabilities().GL_ARB_multi_draw_indirect) {
+            throw new RuntimeException("Quantum requires compute shader and multi-draw indirect support");
+        }
+
+        chunkStorage = new ChunkStorage();
+        chunkManager = new ChunkManager(chunkStorage);
+        renderer = new GPURenderer(chunkStorage, chunkManager);
+
+        initialized = true;
+        LOGGER.info("Quantum Engine initialized (GPU-driven, integrated with vanilla rendering)");
+    }
+
+    public static Engine getInstance() {
+        if (instance == null) instance = new Engine();
+        return instance;
+    }
+
+    public void renderChunks() {
+        if (!initialized) return;
+        MinecraftClient mc = MinecraftClient.getInstance();
+        if (mc.world == null || mc.player == null) return;
+
+        Camera cam = mc.gameRenderer.getCamera();
+        Vec3d pos = cam.getPos();
+        float fov = (float) mc.options.getFov().getValue();  // fixed access
+        float aspect = (float) mc.getWindow().getFramebufferWidth() / mc.getWindow().getFramebufferHeight();
+
+        renderer.renderChunks(
+            (float)pos.x, (float)pos.y, (float)pos.z,
+            (float)cam.getPitch(), (float)cam.getYaw(),
+            fov, aspect, 0.05f, 1000.0f,
+            mc.getFramebuffer().getDepthAttachment(),
+            mc.getWindow().getFramebufferWidth(),
+            mc.getWindow().getFramebufferHeight()
+        );
+    }
+
+    public void shutdown() {
+        if (renderer != null) renderer.cleanup();
+        if (chunkStorage != null) chunkStorage.cleanup();
+        if (chunkManager != null) chunkManager.shutdown();
+        initialized = false;
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\engine\render\pipeline\GPURenderer.java =====
+package com.imsooffline.quantum.engine.render.pipeline;
+
+import com.imsooffline.quantum.config.QuantumConfig;
+import com.imsooffline.quantum.engine.render.shader.ShaderLoader;
+import com.imsooffline.quantum.engine.world.ChunkManager;
+import com.imsooffline.quantum.engine.world.ChunkStorage;
+import org.lwjgl.BufferUtils;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import java.nio.ByteBuffer;
+import java.nio.FloatBuffer;
+import java.nio.IntBuffer;
+
+import static org.lwjgl.opengl.GL15.*;
+import static org.lwjgl.opengl.GL20.*;
+import static org.lwjgl.opengl.GL30.*;
+import static org.lwjgl.opengl.GL31.*;
+import static org.lwjgl.opengl.GL42.*;
+import static org.lwjgl.opengl.GL43.*;
+import static org.lwjgl.opengl.GL45.*;
+
+public class GPURenderer implements ChunkStorage.DirtyChunkCallback {
+    private static final Logger LOGGER = LoggerFactory.getLogger(GPURenderer.class);
+    private static final boolean DEBUG = false;
+
+    private static final int MAX_CLUSTERS = 2_000_000;
+    private static final int MAX_MESHLETS = 8_000_000;
+    private static final int MAX_VERTICES = MAX_MESHLETS * 4;
+    private static final int MAX_INDICES = MAX_MESHLETS * 6;
+    private static final int MAX_DIRTY_CHUNKS = 65536;
+
+    // GPU buffers
+    private final int vertexBuffer;
+    private final int indexBuffer;
+    private final int meshletMetaBuffer;
+    private final int clusterBuffer;
+    private final int indirectBufferA, indirectBufferB;
+    private final int compactIndirectBuffer;
+    private final int compactDrawCountBuffer;
+    private final int meshletCounterBuffer;
+    private final int clusterCounterBuffer;
+    private final int cameraUBO;
+    private final int hzbTexture;
+    private final int hzbFramebuffer;
+    private final int dirtyChunkQueueBuffer;
+    private final int dirtyChunkHeadBuffer;
+    private final int dirtyChunkTailBuffer;
+    private final int prevVisibilityBuffer, curVisibilityBuffer;
+    private final int prevMatrixUBO;
+
+    // Shader programs
+    private final int buildMeshletProgram;
+    private final int clusterCullProgram;
+    private final int visibilityProgram;
+    private final int hzbBuildProgram;
+    private final int temporalProgram;
+    private final int compactProgram;
+
+    // Uniform locations
+    private final int uniformLod0Distance, uniformLod1Distance, uniformLod2Distance;
+    private final int uniformClusterSizeLOD0, uniformClusterSizeLOD1, uniformClusterSizeLOD2;
+
+    private final ChunkStorage chunkStorage;
+    private final ChunkManager chunkManager;
+
+    private int subgroupSize = 32;
+    private int screenWidth, screenHeight;
+    private int cpuHead = 0;
+    private int activeIndirectBuffer = 0;
+    private int activeVisibilityBuffer = 0;
+    private long rebuildFence = 0;
+    private float[] prevViewProj = new float[16];
+    private float prevCamX, prevCamY, prevCamZ;
+
+    private static GPURenderer instance;
+    private int lastMeshletCount = 0;
+    private int lastClusterCount = 0;
+    private long lastFrameTime = 0;
+    private long frameStartTime = 0;
+
+    public GPURenderer(ChunkStorage storage, ChunkManager manager) {
+        this.chunkStorage = storage;
+        this.chunkManager = manager;
+        storage.setDirtyCallback(this);
+        instance = this;
+
+        LOGGER.info("Subgroup size (default): {}", subgroupSize);
+
+        vertexBuffer = glCreateBuffers();
+        indexBuffer = glCreateBuffers();
+        meshletMetaBuffer = glCreateBuffers();
+        clusterBuffer = glCreateBuffers();
+        indirectBufferA = glCreateBuffers();
+        indirectBufferB = glCreateBuffers();
+        compactIndirectBuffer = glCreateBuffers();
+        compactDrawCountBuffer = glCreateBuffers();
+        meshletCounterBuffer = glCreateBuffers();
+        clusterCounterBuffer = glCreateBuffers();
+        cameraUBO = glCreateBuffers();
+        prevMatrixUBO = glCreateBuffers();
+        dirtyChunkQueueBuffer = glCreateBuffers();
+        dirtyChunkHeadBuffer = glCreateBuffers();
+        dirtyChunkTailBuffer = glCreateBuffers();
+        prevVisibilityBuffer = glCreateBuffers();
+        curVisibilityBuffer = glCreateBuffers();
+
+        glNamedBufferStorage(vertexBuffer, (long) MAX_VERTICES * 12L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(indexBuffer, (long) MAX_INDICES * 2L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(meshletMetaBuffer, (long) MAX_MESHLETS * 32L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(clusterBuffer, (long) MAX_CLUSTERS * 32L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(indirectBufferA, (long) MAX_MESHLETS * 20L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(indirectBufferB, (long) MAX_MESHLETS * 20L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(compactIndirectBuffer, (long) MAX_MESHLETS * 20L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(compactDrawCountBuffer, 4L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(meshletCounterBuffer, 4L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(clusterCounterBuffer, 4L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(cameraUBO, 192, GL_DYNAMIC_DRAW);
+        glNamedBufferStorage(prevMatrixUBO, 128, GL_DYNAMIC_DRAW);
+        glNamedBufferStorage(dirtyChunkQueueBuffer, (long) MAX_DIRTY_CHUNKS * 4L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(dirtyChunkHeadBuffer, 4L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(dirtyChunkTailBuffer, 4L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(prevVisibilityBuffer, (long) MAX_MESHLETS * 4L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(curVisibilityBuffer, (long) MAX_MESHLETS * 4L, GL_DYNAMIC_STORAGE_BIT);
+
+        glClearNamedBufferSubData(dirtyChunkHeadBuffer, GL_R32UI, 0, 4, GL_RED_INTEGER, GL_UNSIGNED_INT, new int[]{0});
+        glClearNamedBufferSubData(dirtyChunkTailBuffer, GL_R32UI, 0, 4, GL_RED_INTEGER, GL_UNSIGNED_INT, new int[]{0});
+
+        hzbTexture = glCreateTextures(GL_TEXTURE_2D);
+        hzbFramebuffer = glCreateFramebuffers();
+        glNamedFramebufferTexture(hzbFramebuffer, GL_DEPTH_ATTACHMENT, hzbTexture, 0);
+
+        buildMeshletProgram = ShaderLoader.loadCompute("quantum/build_meshlet.comp");
+        clusterCullProgram  = ShaderLoader.loadCompute("quantum/cluster_cull.comp");
+        visibilityProgram   = ShaderLoader.loadCompute("quantum/visibility.comp");
+        hzbBuildProgram     = ShaderLoader.loadCompute("quantum/hzb_build.comp");
+        temporalProgram     = ShaderLoader.loadCompute("quantum/temporal.comp");
+        compactProgram      = ShaderLoader.loadCompute("quantum/compact_draws.comp");
+
+        uniformLod0Distance = glGetUniformLocation(buildMeshletProgram, "lod0Distance");
+        uniformLod1Distance = glGetUniformLocation(buildMeshletProgram, "lod1Distance");
+        uniformLod2Distance = glGetUniformLocation(buildMeshletProgram, "lod2Distance");
+        uniformClusterSizeLOD0 = glGetUniformLocation(buildMeshletProgram, "clusterSizeLOD0");
+        uniformClusterSizeLOD1 = glGetUniformLocation(buildMeshletProgram, "clusterSizeLOD1");
+        uniformClusterSizeLOD2 = glGetUniformLocation(buildMeshletProgram, "clusterSizeLOD2");
+
+        int vao = chunkStorage.getVAO();
+        glVertexArrayVertexBuffer(vao, 0, vertexBuffer, 0, 12);
+
+        applyConfig(QuantumConfig.load());
+        LOGGER.info("GPURenderer ready");
+    }
+
+    public static GPURenderer getInstance() { return instance; }
+    public int getTotalMeshlets() { return lastMeshletCount; }
+    public int getClusterCount() { return lastClusterCount; }
+    public long getLastFrameTime() { return lastFrameTime; }
+
+    public void applyConfig(QuantumConfig cfg) {
+        glUseProgram(buildMeshletProgram);
+        glProgramUniform1i(buildMeshletProgram, uniformLod0Distance, cfg.lod0Distance);
+        glProgramUniform1i(buildMeshletProgram, uniformLod1Distance, cfg.lod1Distance);
+        glProgramUniform1i(buildMeshletProgram, uniformLod2Distance, cfg.lod2Distance);
+        glProgramUniform1i(buildMeshletProgram, uniformClusterSizeLOD0, cfg.clusterSizeLOD0);
+        glProgramUniform1i(buildMeshletProgram, uniformClusterSizeLOD1, cfg.clusterSizeLOD1);
+        glProgramUniform1i(buildMeshletProgram, uniformClusterSizeLOD2, cfg.clusterSizeLOD2);
+        LOGGER.info("Applied config: LOD distances {}/{}/{}, cluster sizes {}/{}/{}",
+                cfg.lod0Distance, cfg.lod1Distance, cfg.lod2Distance,
+                cfg.clusterSizeLOD0, cfg.clusterSizeLOD1, cfg.clusterSizeLOD2);
+    }
+
+    @Override
+    public void markChunkDirty(int chunkIndex) {
+        int head = cpuHead;
+        int newHead = (head + 1) % MAX_DIRTY_CHUNKS;
+        glNamedBufferSubData(dirtyChunkQueueBuffer, (long) head * 4, BufferUtils.createIntBuffer(1).put(chunkIndex).flip());
+        glNamedBufferSubData(dirtyChunkHeadBuffer, 0, BufferUtils.createIntBuffer(1).put(newHead).flip());
+        cpuHead = newHead;
+        glMemoryBarrier(GL_CLIENT_MAPPED_BUFFER_BARRIER_BIT);
+    }
+
+    public void renderChunks(float camX, float camY, float camZ, float pitch, float yaw,
+                             float fov, float aspect, float nearZ, float farZ,
+                             int depthTexture, int width, int height) {
+        frameStartTime = System.nanoTime();
+        if (chunkStorage.getChunkCount() == 0) return;
+
+        if (width != screenWidth || height != screenHeight) {
+            screenWidth = width;
+            screenHeight = height;
+            updateHiZSize();
+        }
+
+        rebuildDirtyMeshlets();
+        if (rebuildFence != 0) glWaitSync(rebuildFence, 0, GL_TIMEOUT_IGNORED);
+
+        buildHiZ(depthTexture, width, height);
+        updateCamera(camX, camY, camZ, pitch, yaw, fov, aspect, nearZ, farZ);
+
+        int writeIndirect = (activeIndirectBuffer == 0) ? indirectBufferB : indirectBufferA;
+
+        glUseProgram(clusterCullProgram);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 0, clusterBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 1, writeIndirect);
+        glBindBufferBase(GL_UNIFORM_BUFFER, 0, cameraUBO);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 2, clusterCounterBuffer);
+        glDispatchCompute((MAX_CLUSTERS + subgroupSize - 1) / subgroupSize, 1, 1);
+        glMemoryBarrier(GL_SHADER_STORAGE_BARRIER_BIT);
+
+        glUseProgram(visibilityProgram);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 0, meshletMetaBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 1, writeIndirect);
+        glBindBufferBase(GL_UNIFORM_BUFFER, 0, cameraUBO);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 2, meshletCounterBuffer);
+        glUniform1i(glGetUniformLocation(visibilityProgram, "hizTex"), 0);
+        glActiveTexture(GL_TEXTURE0);
+        glBindTexture(GL_TEXTURE_2D, hzbTexture);
+        glDispatchCompute((MAX_MESHLETS + subgroupSize - 1) / subgroupSize, 1, 1);
+        glMemoryBarrier(GL_COMMAND_BARRIER_BIT | GL_SHADER_STORAGE_BARRIER_BIT);
+
+        glUseProgram(compactProgram);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 0, writeIndirect);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 1, compactIndirectBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 2, compactDrawCountBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 3, meshletCounterBuffer);
+        glDispatchCompute((MAX_MESHLETS + 255) / 256, 1, 1);
+        glMemoryBarrier(GL_COMMAND_BARRIER_BIT | GL_SHADER_STORAGE_BARRIER_BIT);
+
+        int readVis = (activeVisibilityBuffer == 0) ? prevVisibilityBuffer : curVisibilityBuffer;
+        int writeVis = (activeVisibilityBuffer == 0) ? curVisibilityBuffer : prevVisibilityBuffer;
+        glUseProgram(temporalProgram);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 0, readVis);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 1, writeVis);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 2, meshletMetaBuffer);
+        glBindBufferBase(GL_UNIFORM_BUFFER, 0, cameraUBO);
+        glBindBufferBase(GL_UNIFORM_BUFFER, 1, prevMatrixUBO);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 3, meshletCounterBuffer);
+        glDispatchCompute((MAX_MESHLETS + 255) / 256, 1, 1);
+        glMemoryBarrier(GL_SHADER_STORAGE_BARRIER_BIT);
+        activeVisibilityBuffer ^= 1;
+
+        IntBuffer drawCountBuf = BufferUtils.createIntBuffer(1);
+        glGetNamedBufferSubData(compactDrawCountBuffer, 0, drawCountBuf);
+        int drawCount = drawCountBuf.get(0);
+
+        glBindVertexArray(chunkStorage.getVAO());
+        glBindBuffer(GL_DRAW_INDIRECT_BUFFER, compactIndirectBuffer);
+        glMultiDrawElementsIndirect(GL_TRIANGLES, GL_UNSIGNED_SHORT, 0, drawCount, 20);
+        activeIndirectBuffer ^= 1;
+
+        lastFrameTime = System.nanoTime() - frameStartTime;
+        if (DEBUG) debugCheckCounters();
+    }
+
+    private int getDirtyChunkCount() {
+        IntBuffer headBuf = BufferUtils.createIntBuffer(1);
+        IntBuffer tailBuf = BufferUtils.createIntBuffer(1);
+        glGetNamedBufferSubData(dirtyChunkHeadBuffer, 0, headBuf);
+        glGetNamedBufferSubData(dirtyChunkTailBuffer, 0, tailBuf);
+        int head = headBuf.get(0);
+        int tail = tailBuf.get(0);
+        return (head >= tail) ? head - tail : MAX_DIRTY_CHUNKS - tail + head;
+    }
+
+    private void rebuildDirtyMeshlets() {
+        glClearNamedBufferSubData(meshletCounterBuffer, GL_R32UI, 0, 4, GL_RED_INTEGER, GL_UNSIGNED_INT, new int[]{0});
+        glClearNamedBufferSubData(clusterCounterBuffer, GL_R32UI, 0, 4, GL_RED_INTEGER, GL_UNSIGNED_INT, new int[]{0});
+
+        int dirtyCount = getDirtyChunkCount();
+        if (dirtyCount == 0) return;
+
+        glUseProgram(buildMeshletProgram);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 0, chunkStorage.getVoxelBuffer());
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 1, chunkStorage.getPaletteBuffer());
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 2, vertexBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 3, indexBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 4, chunkStorage.getChunkInfoBuffer());
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 5, clusterBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 6, meshletCounterBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 7, clusterCounterBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 8, dirtyChunkQueueBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 9, chunkStorage.getDirtyFlagBuffer());
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 10, dirtyChunkHeadBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 11, dirtyChunkTailBuffer);
+        glBindBufferBase(GL_SHADER_STORAGE_BUFFER, 12, chunkStorage.getChunkCoordToIndexBuffer());
+
+        glProgramUniform1i(buildMeshletProgram, glGetUniformLocation(buildMeshletProgram, "maxMeshlets"), MAX_MESHLETS);
+        glProgramUniform1i(buildMeshletProgram, glGetUniformLocation(buildMeshletProgram, "maxClusters"), MAX_CLUSTERS);
+        glProgramUniform1i(buildMeshletProgram, glGetUniformLocation(buildMeshletProgram, "chunkCount"), chunkStorage.getChunkCount());
+        glProgramUniform1i(buildMeshletProgram, glGetUniformLocation(buildMeshletProgram, "maxDirtyChunks"), MAX_DIRTY_CHUNKS);
+        glProgramUniform3i(buildMeshletProgram, glGetUniformLocation(buildMeshletProgram, "chunkGridSize"),
+                           chunkStorage.getGridSizeX(), chunkStorage.getGridSizeY(), chunkStorage.getGridSizeZ());
+        glProgramUniform3i(buildMeshletProgram, glGetUniformLocation(buildMeshletProgram, "worldMin"),
+                           chunkStorage.getMinX(), chunkStorage.getMinY(), chunkStorage.getMinZ());
+
+        glDispatchCompute(dirtyCount, 1, 1);
+        glMemoryBarrier(GL_SHADER_STORAGE_BARRIER_BIT | GL_VERTEX_ATTRIB_ARRAY_BARRIER_BIT);
+
+        IntBuffer meshletCountBuf = BufferUtils.createIntBuffer(1);
+        glGetNamedBufferSubData(meshletCounterBuffer, 0, meshletCountBuf);
+        lastMeshletCount = meshletCountBuf.get(0);
+        IntBuffer clusterCountBuf = BufferUtils.createIntBuffer(1);
+        glGetNamedBufferSubData(clusterCounterBuffer, 0, clusterCountBuf);
+        lastClusterCount = clusterCountBuf.get(0);
+
+        if (rebuildFence != 0) glDeleteSync(rebuildFence);
+        rebuildFence = glFenceSync(GL_SYNC_GPU_COMMANDS_COMPLETE, 0);
+    }
+
+    private void buildHiZ(int depthTexture, int width, int height) {
+        glCopyImageSubData(depthTexture, GL_TEXTURE_2D, 0, 0, 0, 0,
+                           hzbTexture, GL_TEXTURE_2D, 0, 0, 0, 0,
+                           width, height, 1);
+        glUseProgram(hzbBuildProgram);
+        int mipLevels = glGetTextureParameteri(hzbTexture, GL_TEXTURE_IMMUTABLE_LEVELS);
+        for (int mip = 1; mip < mipLevels; mip++) {
+            int srcWidth = Math.max(1, width >> (mip-1));
+            int srcHeight = Math.max(1, height >> (mip-1));
+            glBindImageTexture(0, hzbTexture, mip-1, false, 0, GL_READ_ONLY, GL_R32F);
+            glBindImageTexture(1, hzbTexture, mip, false, 0, GL_WRITE_ONLY, GL_R32F);
+            int groupsX = (srcWidth + 7) / 8;
+            int groupsY = (srcHeight + 7) / 8;
+            glDispatchCompute(groupsX, groupsY, 1);
+            glMemoryBarrier(GL_TEXTURE_FETCH_BARRIER_BIT);
+        }
+    }
+
+    private void updateHiZSize() {
+        int levels = (int)(Math.log(Math.max(screenWidth, screenHeight)) / Math.log(2)) + 1;
+        glTextureStorage2D(hzbTexture, levels, GL_R32F, screenWidth, screenHeight);
+        glTextureParameteri(hzbTexture, GL_TEXTURE_MIN_FILTER, GL_LINEAR_MIPMAP_NEAREST);
+        glTextureParameteri(hzbTexture, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+        glTextureParameteri(hzbTexture, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+        glTextureParameteri(hzbTexture, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+    }
+
+    private void updateCamera(float x, float y, float z, float pitch, float yaw,
+                              float fov, float aspect, float nearZ, float farZ) {
+        glNamedBufferSubData(prevMatrixUBO, 0, BufferUtils.createFloatBuffer(16).put(prevViewProj).flip());
+        glNamedBufferSubData(prevMatrixUBO, 64, BufferUtils.createFloatBuffer(3).put(prevCamX).put(prevCamY).put(prevCamZ).flip());
+
+        float[] viewMatrix = computeViewMatrix(x, y, z, pitch, yaw);
+        float[] projMatrix = computeProjectionMatrix(fov, aspect, nearZ, farZ);
+        float[] viewProj = multiplyMatrices(projMatrix, viewMatrix);
+        System.arraycopy(viewProj, 0, prevViewProj, 0, 16);
+        prevCamX = x; prevCamY = y; prevCamZ = z;
+
+        float tanHalfFov = (float) Math.tan(Math.toRadians(fov / 2));
+        ByteBuffer buf = BufferUtils.createByteBuffer(192);
+        FloatBuffer fb = buf.asFloatBuffer();
+        fb.put(viewProj);
+        fb.put(viewProj);
+        fb.put(x).put(y).put(z).put(1.0f);
+        fb.put(nearZ).put(farZ).put(tanHalfFov).put(aspect);
+        fb.put(0f).put(0f).put(0f).put(0f);
+        fb.flip();
+        glNamedBufferSubData(cameraUBO, 0, buf);
+    }
+
+    private float[] computeViewMatrix(float x, float y, float z, float pitch, float yaw) {
+        float cosPitch = (float) Math.cos(Math.toRadians(pitch));
+        float sinPitch = (float) Math.sin(Math.toRadians(pitch));
+        float cosYaw = (float) Math.cos(Math.toRadians(yaw));
+        float sinYaw = (float) Math.sin(Math.toRadians(yaw));
+        float[] forward = { sinYaw * cosPitch, -sinPitch, cosYaw * cosPitch };
+        float[] right = { cosYaw, 0, -sinYaw };
+        float[] up = { sinYaw * sinPitch, cosPitch, cosYaw * sinPitch };
+        float[] view = new float[16];
+        view[0] = right[0]; view[1] = up[0]; view[2] = -forward[0]; view[3] = 0;
+        view[4] = right[1]; view[5] = up[1]; view[6] = -forward[1]; view[7] = 0;
+        view[8] = right[2]; view[9] = up[2]; view[10] = -forward[2]; view[11] = 0;
+        view[12] = -dot(right, x, y, z);
+        view[13] = -dot(up, x, y, z);
+        view[14] = dot(forward, x, y, z);
+        view[15] = 1;
+        return view;
+    }
+
+    private float[] computeProjectionMatrix(float fov, float aspect, float nearZ, float farZ) {
+        float tanHalfFov = (float) Math.tan(Math.toRadians(fov / 2));
+        float zRange = farZ - nearZ;
+        float[] proj = new float[16];
+        proj[0] = 1.0f / (aspect * tanHalfFov);
+        proj[5] = 1.0f / tanHalfFov;
+        proj[10] = -(farZ + nearZ) / zRange;
+        proj[11] = -1;
+        proj[14] = -(2 * farZ * nearZ) / zRange;
+        proj[15] = 0;
+        return proj;
+    }
+
+    private float[] multiplyMatrices(float[] a, float[] b) {
+        float[] result = new float[16];
+        for (int i = 0; i < 4; i++) {
+            for (int j = 0; j < 4; j++) {
+                result[i*4+j] = a[i*4+0]*b[0*4+j] + a[i*4+1]*b[1*4+j] +
+                                a[i*4+2]*b[2*4+j] + a[i*4+3]*b[3*4+j];
+            }
+        }
+        return result;
+    }
+
+    private float dot(float[] v, float x, float y, float z) {
+        return v[0]*x + v[1]*y + v[2]*z;
+    }
+
+    private void debugCheckCounters() {
+        IntBuffer meshletCount = BufferUtils.createIntBuffer(1);
+        glGetNamedBufferSubData(meshletCounterBuffer, 0, meshletCount);
+        IntBuffer clusterCount = BufferUtils.createIntBuffer(1);
+        glGetNamedBufferSubData(clusterCounterBuffer, 0, clusterCount);
+        LOGGER.debug("Meshlets: {}, Clusters: {}", meshletCount.get(0), clusterCount.get(0));
+    }
+
+    public void cleanup() {
+        if (rebuildFence != 0) glDeleteSync(rebuildFence);
+        glDeleteProgram(buildMeshletProgram);
+        glDeleteProgram(clusterCullProgram);
+        glDeleteProgram(visibilityProgram);
+        glDeleteProgram(hzbBuildProgram);
+        glDeleteProgram(temporalProgram);
+        glDeleteProgram(compactProgram);
+        glDeleteBuffers(new int[]{
+            vertexBuffer, indexBuffer, meshletMetaBuffer, clusterBuffer,
+            indirectBufferA, indirectBufferB, compactIndirectBuffer, compactDrawCountBuffer,
+            meshletCounterBuffer, clusterCounterBuffer,
+            cameraUBO, prevMatrixUBO, dirtyChunkQueueBuffer, dirtyChunkHeadBuffer, dirtyChunkTailBuffer,
+            prevVisibilityBuffer, curVisibilityBuffer
+        });
+        glDeleteTextures(hzbTexture);
+        glDeleteFramebuffers(hzbFramebuffer);
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\engine\render\shader\ShaderLoader.java =====
+package com.imsooffline.quantum.engine.render.shader;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import java.io.BufferedReader;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.stream.Collectors;
+
+import static org.lwjgl.opengl.GL45.*;
+
+public class ShaderLoader {
+    private static final Logger LOGGER = LoggerFactory.getLogger(ShaderLoader.class);
+    private static final Map<String, Integer> cache = new HashMap<>();
+
+    public static int loadCompute(String path) {
+        if (cache.containsKey(path)) return cache.get(path);
+        String source = readSource(path);
+        if (source == null) throw new RuntimeException("Shader not found: " + path);
+        int shader = glCreateShader(GL_COMPUTE_SHADER);
+        glShaderSource(shader, source);
+        glCompileShader(shader);
+        if (glGetShaderi(shader, GL_COMPILE_STATUS) == GL_FALSE) {
+            String log = glGetShaderInfoLog(shader);
+            LOGGER.error("Compile error in {}:\n{}", path, log);
+            glDeleteShader(shader);
+            throw new RuntimeException("Shader compile failed: " + path);
+        }
+        int program = glCreateProgram();
+        glAttachShader(program, shader);
+        glLinkProgram(program);
+        if (glGetProgrami(program, GL_LINK_STATUS) == GL_FALSE) {
+            String log = glGetProgramInfoLog(program);
+            LOGGER.error("Link error in {}:\n{}", path, log);
+            glDeleteProgram(program);
+            glDeleteShader(shader);
+            throw new RuntimeException("Program link failed: " + path);
+        }
+        glDeleteShader(shader);
+        cache.put(path, program);
+        LOGGER.info("Loaded compute shader: {}", path);
+        return program;
+    }
+
+    private static String readSource(String path) {
+        String[] tryPaths = {
+            "assets/quantum/shader/programs/" + path,
+            "shader/programs/" + path,
+            path
+        };
+        for (String p : tryPaths) {
+            try (InputStream is = ShaderLoader.class.getClassLoader().getResourceAsStream(p)) {
+                if (is != null) {
+                    try (BufferedReader r = new BufferedReader(new InputStreamReader(is, StandardCharsets.UTF_8))) {
+                        return r.lines().collect(Collectors.joining("\n"));
+                    }
+                }
+            } catch (Exception e) {
+                LOGGER.warn("Failed to read {}: {}", p, e.getMessage());
+            }
+        }
+        return null;
+    }
+
+    public static void cleanup() {
+        cache.values().forEach(id -> glDeleteProgram(id));  // fixed
+        cache.clear();
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\engine\util\MathUtil.java =====
+package com.imsooffline.quantum.engine.util;
+
+public class MathUtil {
+    public static float clamp(float v, float min, float max) { return Math.min(max, Math.max(min, v)); }
+    public static int clamp(int v, int min, int max) { return Math.min(max, Math.max(min, v)); }
+    public static float lerp(float a, float b, float t) { return a + (b - a) * t; }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\engine\util\Vector3.java =====
+package com.imsooffline.quantum.engine.util;
+
+public class Vector3 {
+    public float x, y, z;
+
+    public Vector3() { this(0, 0, 0); }
+    public Vector3(float x, float y, float z) { this.x = x; this.y = y; this.z = z; }
+    public Vector3 add(Vector3 v) { return new Vector3(x + v.x, y + v.y, z + v.z); }
+    public Vector3 sub(Vector3 v) { return new Vector3(x - v.x, y - v.y, z - v.z); }
+    public Vector3 scale(float s) { return new Vector3(x * s, y * s, z * s); }
+    public float dot(Vector3 v) { return x * v.x + y * v.y + z * v.z; }
+    public Vector3 cross(Vector3 v) { return new Vector3(y * v.z - z * v.y, z * v.x - x * v.z, x * v.y - y * v.x); }
+    public float length() { return (float) Math.sqrt(x * x + y * y + z * z); }
+    public Vector3 normalize() { float l = length(); if (l == 0) return new Vector3(); return scale(1f / l); }
+    public void set(float x, float y, float z) { this.x = x; this.y = y; this.z = z; }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\engine\world\Chunk.java =====
+package com.imsooffline.quantum.engine.world;
+
+/**
+ * Chunk with palette‑compressed block data. No CPU meshing.
+ * Only stores raw voxel data; GPU generates meshlets directly.
+ */
+public class Chunk {
+    public final int chunkX, chunkY, chunkZ;
+    private final byte[] blockIds = new byte[16 * 16 * 16];
+    private int[] palette = new int[256];
+    private int paletteSize = 1; // index 0 = air
+    public volatile boolean dirty = true;
+
+    public Chunk(int x, int y, int z) {
+        this.chunkX = x;
+        this.chunkY = y;
+        this.chunkZ = z;
+        palette[0] = 0;
+    }
+
+    public int getBlock(int x, int y, int z) {
+        byte idx = blockIds[x + 16 * (y + 16 * z)];
+        return palette[idx & 0xFF];
+    }
+
+    public void setBlock(int x, int y, int z, int id) {
+        byte idx = getPaletteIndex(id);
+        blockIds[x + 16 * (y + 16 * z)] = idx;
+        dirty = true;
+    }
+
+    private byte getPaletteIndex(int id) {
+        for (int i = 0; i < paletteSize; i++) {
+            if (palette[i] == id) return (byte) i;
+        }
+        if (paletteSize >= 256) throw new RuntimeException("Palette overflow");
+        palette[paletteSize] = id;
+        return (byte) (paletteSize++);
+    }
+
+    /**
+     * Writes compressed block data (palette indices) into a direct ByteBuffer.
+     */
+    public void writeBlockData(java.nio.ByteBuffer out) {
+        out.put(blockIds);
+    }
+
+    /**
+     * Writes palette data (up to 256 ints) into a direct ByteBuffer.
+     */
+    public void writePalette(java.nio.ByteBuffer out) {
+        for (int i = 0; i < paletteSize; i++) out.putInt(palette[i]);
+        for (int i = paletteSize; i < 256; i++) out.putInt(0);
+    }
+
+    public int getPaletteSize() { return paletteSize; }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\engine\world\ChunkManager.java =====
+package com.imsooffline.quantum.engine.world;
+
+import java.util.*;
+import java.util.concurrent.ConcurrentHashMap;
+
+/**
+ * Manages active chunks. Generates terrain on CPU (only because it's simple).
+ * Marks chunks dirty so GPU can rebuild meshlets.
+ */
+public class ChunkManager {
+    private final ChunkStorage storage;
+    private final Map<Long, Chunk> activeChunks = new ConcurrentHashMap<>();
+    private int centerX, centerZ;
+    private final int loadRadius = 12;
+    private int lastCenterX, lastCenterZ;
+
+    public ChunkManager(ChunkStorage storage) {
+        this.storage = storage;
+    }
+
+    public void updateCenter(int cx, int cy, int cz) {
+        if (cx == lastCenterX && cz == lastCenterZ) return;
+        lastCenterX = cx;
+        lastCenterZ = cz;
+        centerX = cx;
+        centerZ = cz;
+
+        Set<Long> toRemove = new HashSet<>(activeChunks.keySet());
+        List<Chunk> toAdd = new ArrayList<>();
+
+        for (int x = centerX - loadRadius; x <= centerX + loadRadius; x++) {
+            for (int z = centerZ - loadRadius; z <= centerZ + loadRadius; z++) {
+                for (int y = -4; y <= 4; y++) {
+                    long key = key(x, y, z);
+                    if (activeChunks.containsKey(key)) {
+                        toRemove.remove(key);
+                    } else {
+                        Chunk c = new Chunk(x, y, z);
+                        generateTerrain(c);
+                        activeChunks.put(key, c);
+                        toAdd.add(c);
+                    }
+                }
+            }
+        }
+
+        for (long key : toRemove) {
+            activeChunks.remove(key);
+        }
+
+        if (!toAdd.isEmpty()) {
+            storage.updateChunks(toAdd);
+            // Mark all chunks as dirty for GPU meshlet rebuild
+            for (Chunk c : toAdd) {
+                storage.markChunkDirty(c.chunkX, c.chunkY, c.chunkZ);
+            }
+        }
+    }
+
+    private void generateTerrain(Chunk c) {
+        for (int x = 0; x < 16; x++) {
+            for (int z = 0; z < 16; z++) {
+                int worldYBase = c.chunkY * 16;
+                int height = (int) (Math.sin(c.chunkX * 16 + x) * 2 +
+                                    Math.cos(c.chunkZ * 16 + z) * 2 + 0);
+                for (int y = 0; y < 16; y++) {
+                    int worldY = worldYBase + y;
+                    if (worldY < -2) c.setBlock(x, y, z, 1);
+                    else if (worldY == -2) c.setBlock(x, y, z, 2);
+                    else if (worldY > -2 && worldY <= height) c.setBlock(x, y, z, 3);
+                    else c.setBlock(x, y, z, 0);
+                }
+            }
+        }
+    }
+
+    public Collection<Chunk> getActiveChunks() {
+        return activeChunks.values();
+    }
+
+    private long key(int x, int y, int z) {
+        return ((long) x << 40) | ((long) (y & 0xFFFFF) << 20) | (z & 0xFFFFF);
+    }
+
+    public void shutdown() { }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\engine\world\ChunkStorage.java =====
+package com.imsooffline.quantum.engine.world;
+
+import org.lwjgl.BufferUtils;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import java.nio.ByteBuffer;
+import java.nio.IntBuffer;
+import java.util.Collection;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Stack;
+
+import static org.lwjgl.opengl.GL15.*;
+import static org.lwjgl.opengl.GL30.*;
+import static org.lwjgl.opengl.GL42.glMemoryBarrier;
+import static org.lwjgl.opengl.GL44.GL_CLIENT_MAPPED_BUFFER_BARRIER_BIT;
+import static org.lwjgl.opengl.GL44.GL_DYNAMIC_STORAGE_BIT;
+import static org.lwjgl.opengl.GL44.GL_MAP_COHERENT_BIT;
+import static org.lwjgl.opengl.GL44.GL_MAP_PERSISTENT_BIT;
+import static org.lwjgl.opengl.GL45.*;
+
+public class ChunkStorage {
+    private static final Logger LOGGER = LoggerFactory.getLogger(ChunkStorage.class);
+    private static final int MAX_CHUNKS = 65536;
+    private static final int VOXELS_PER_CHUNK_BYTES = 16 * 16 * 16;
+    private static final int VOXELS_PER_CHUNK_UINTS = VOXELS_PER_CHUNK_BYTES / 4;
+    private static final int PALETTE_SIZE_BYTES = 256 * 4;
+    private static final int PALETTE_SIZE_UINTS = 256;
+
+    private final int voxelBuffer;
+    private final int paletteBuffer;
+    private final int chunkInfoBuffer;
+    private final int dirtyFlagBuffer;
+    private int chunkCoordToIndexBuffer;
+    private final int vao;
+
+    private final ByteBuffer mappedVoxel;
+    private final ByteBuffer mappedPalette;
+    private final IntBuffer mappedDirtyFlags;
+    private IntBuffer mappedChunkCoordToIndex;
+
+    private final Map<Long, Integer> chunkToIndex = new HashMap<>();
+    private final Stack<Integer> freeIndices = new Stack<>();
+    private int chunkCount = 0;
+
+    private int minX = Integer.MAX_VALUE, maxX = Integer.MIN_VALUE;
+    private int minY = Integer.MAX_VALUE, maxY = Integer.MIN_VALUE;
+    private int minZ = Integer.MAX_VALUE, maxZ = Integer.MIN_VALUE;
+
+    private int gridX = 1, gridY = 1, gridZ = 1;
+    private int mappingBufferSize = 0;
+
+    private DirtyChunkCallback dirtyCallback;
+
+    public interface DirtyChunkCallback {
+        void markChunkDirty(int chunkIndex);
+    }
+
+    public ChunkStorage() {
+        voxelBuffer = glCreateBuffers();
+        paletteBuffer = glCreateBuffers();
+        chunkInfoBuffer = glCreateBuffers();
+        dirtyFlagBuffer = glCreateBuffers();
+        chunkCoordToIndexBuffer = glCreateBuffers();
+        vao = glCreateVertexArrays();
+
+        // Static buffers (never resized) – created with mapping flags
+        glNamedBufferStorage(voxelBuffer, (long) MAX_CHUNKS * VOXELS_PER_CHUNK_BYTES,
+                GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_COHERENT_BIT);
+        glNamedBufferStorage(paletteBuffer, (long) MAX_CHUNKS * PALETTE_SIZE_BYTES,
+                GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_COHERENT_BIT);
+        glNamedBufferStorage(chunkInfoBuffer, (long) MAX_CHUNKS * 16L, GL_DYNAMIC_STORAGE_BIT);
+        glNamedBufferStorage(dirtyFlagBuffer, (long) MAX_CHUNKS * 4L,
+                GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_COHERENT_BIT);
+
+        mappedVoxel = glMapNamedBufferRange(voxelBuffer, 0, (long) MAX_CHUNKS * VOXELS_PER_CHUNK_BYTES,
+                GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_COHERENT_BIT);
+        mappedPalette = glMapNamedBufferRange(paletteBuffer, 0, (long) MAX_CHUNKS * PALETTE_SIZE_BYTES,
+                GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_COHERENT_BIT);
+        mappedDirtyFlags = glMapNamedBufferRange(dirtyFlagBuffer, 0, (long) MAX_CHUNKS * 4L,
+                GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_COHERENT_BIT).asIntBuffer();
+
+        // Initial mapping buffer (will be resized later)
+        resizeMappingBuffer(1, 1, 1);
+
+        glVertexArrayVertexBuffer(vao, 0, 0, 0, 12);
+        glVertexArrayAttribFormat(vao, 0, 3, GL_FLOAT, false, 0);
+        glVertexArrayAttribBinding(vao, 0, 0);
+        glEnableVertexArrayAttrib(vao, 0);
+
+        for (int i = 0; i < MAX_CHUNKS; i++) mappedDirtyFlags.put(i, 0);
+        LOGGER.info("ChunkStorage initialised");
+    }
+
+    private void resizeMappingBuffer(int newGridX, int newGridY, int newGridZ) {
+        int newSizeBytes = newGridX * newGridY * newGridZ * 4;
+        if (newSizeBytes == mappingBufferSize) return;
+
+        // Unmap old if mapped
+        if (mappedChunkCoordToIndex != null) {
+            glUnmapNamedBuffer(chunkCoordToIndexBuffer);
+        }
+        // Delete old buffer and create a new one with proper mapping flags
+        glDeleteBuffers(chunkCoordToIndexBuffer);
+        chunkCoordToIndexBuffer = glCreateBuffers();
+        glNamedBufferStorage(chunkCoordToIndexBuffer, newSizeBytes,
+                GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_COHERENT_BIT);
+        mappingBufferSize = newSizeBytes;
+        gridX = newGridX;
+        gridY = newGridY;
+        gridZ = newGridZ;
+
+        // Map the new buffer
+        ByteBuffer mapped = glMapNamedBufferRange(chunkCoordToIndexBuffer, 0, newSizeBytes,
+                GL_MAP_WRITE_BIT | GL_MAP_PERSISTENT_BIT | GL_MAP_COHERENT_BIT);
+        if (mapped == null) {
+            throw new RuntimeException("Failed to map chunkCoordToIndexBuffer");
+        }
+        mappedChunkCoordToIndex = mapped.asIntBuffer();
+
+        // Fill with -1
+        for (int i = 0; i < newGridX * newGridY * newGridZ; i++) {
+            mappedChunkCoordToIndex.put(i, -1);
+        }
+    }
+
+    private void rebuildMappingBuffer() {
+        int newGridX = getGridSizeX();
+        int newGridY = getGridSizeY();
+        int newGridZ = getGridSizeZ();
+        if (newGridX == 0 || newGridY == 0 || newGridZ == 0) return;
+
+        if (newGridX != gridX || newGridY != gridY || newGridZ != gridZ) {
+            resizeMappingBuffer(newGridX, newGridY, newGridZ);
+        }
+
+        // Reset all entries to -1
+        for (int i = 0; i < newGridX * newGridY * newGridZ; i++) {
+            mappedChunkCoordToIndex.put(i, -1);
+        }
+
+        for (Map.Entry<Long, Integer> entry : chunkToIndex.entrySet()) {
+            long key = entry.getKey();
+            int chunkIdx = entry.getValue();
+            int cx = (int)(key >> 40);
+            int cy = (int)((key >> 20) & 0xFFFFF);
+            int cz = (int)(key & 0xFFFFF);
+            if (cx >= (1 << 19)) cx -= (1 << 20);
+            if (cy >= (1 << 19)) cy -= (1 << 20);
+            if (cz >= (1 << 19)) cz -= (1 << 20);
+
+            int lx = cx - minX;
+            int ly = cy - minY;
+            int lz = cz - minZ;
+            if (lx >= 0 && lx < newGridX && ly >= 0 && ly < newGridY && lz >= 0 && lz < newGridZ) {
+                int linear = (lx * newGridY + ly) * newGridZ + lz;
+                mappedChunkCoordToIndex.put(linear, chunkIdx);
+            }
+        }
+        glMemoryBarrier(GL_CLIENT_MAPPED_BUFFER_BARRIER_BIT);
+    }
+
+    public void setDirtyCallback(DirtyChunkCallback callback) {
+        this.dirtyCallback = callback;
+    }
+
+    public synchronized int[] updateChunks(Collection<Chunk> chunks) {
+        IntBuffer infoBuffer = BufferUtils.createIntBuffer(MAX_CHUNKS * 4);
+        int[] changedIndices = new int[chunks.size()];
+        int changeCount = 0;
+        boolean boundsChanged = false;
+
+        for (Chunk c : chunks) {
+            long key = key(c.chunkX, c.chunkY, c.chunkZ);
+            Integer idx = chunkToIndex.get(key);
+            if (idx == null) {
+                if (!freeIndices.isEmpty()) {
+                    idx = freeIndices.pop();
+                } else {
+                    idx = chunkCount++;
+                }
+                chunkToIndex.put(key, idx);
+
+                int oldMinX = minX, oldMaxX = maxX, oldMinY = minY, oldMaxY = maxY, oldMinZ = minZ, oldMaxZ = maxZ;
+                minX = Math.min(minX, c.chunkX);
+                maxX = Math.max(maxX, c.chunkX);
+                minY = Math.min(minY, c.chunkY);
+                maxY = Math.max(maxY, c.chunkY);
+                minZ = Math.min(minZ, c.chunkZ);
+                maxZ = Math.max(maxZ, c.chunkZ);
+                if (minX != oldMinX || maxX != oldMaxX || minY != oldMinY || maxY != oldMaxY || minZ != oldMinZ || maxZ != oldMaxZ) {
+                    boundsChanged = true;
+                }
+            }
+            changedIndices[changeCount++] = idx;
+
+            int voxelOffsetBytes = idx * VOXELS_PER_CHUNK_BYTES;
+            c.writeBlockData(mappedVoxel.position(voxelOffsetBytes).slice());
+            int paletteOffsetBytes = idx * PALETTE_SIZE_BYTES;
+            c.writePalette(mappedPalette.position(paletteOffsetBytes).slice());
+            int voxelOffsetUints = voxelOffsetBytes / 4;
+            infoBuffer.put(c.chunkX).put(c.chunkY).put(c.chunkZ).put(voxelOffsetUints);
+        }
+
+        if (changeCount > 0) {
+            infoBuffer.flip();
+            glNamedBufferSubData(chunkInfoBuffer, 0, infoBuffer);
+        }
+
+        for (int idx : changedIndices) {
+            if (idx >= 0 && idx < MAX_CHUNKS) {
+                mappedDirtyFlags.put(idx, 1);
+                if (dirtyCallback != null) {
+                    dirtyCallback.markChunkDirty(idx);
+                }
+            }
+        }
+        glMemoryBarrier(GL_CLIENT_MAPPED_BUFFER_BARRIER_BIT);
+
+        if (boundsChanged) {
+            rebuildMappingBuffer();
+        }
+
+        return java.util.Arrays.copyOf(changedIndices, changeCount);
+    }
+
+    public synchronized void removeChunk(int x, int y, int z) {
+        long key = key(x, y, z);
+        Integer idx = chunkToIndex.remove(key);
+        if (idx != null) {
+            freeIndices.push(idx);
+            mappedDirtyFlags.put(idx, 0);
+        }
+        glMemoryBarrier(GL_CLIENT_MAPPED_BUFFER_BARRIER_BIT);
+    }
+
+    public void markChunkDirty(int x, int y, int z) {
+        long key = key(x, y, z);
+        Integer idx = chunkToIndex.get(key);
+        if (idx != null && idx < MAX_CHUNKS) {
+            mappedDirtyFlags.put(idx, 1);
+            if (dirtyCallback != null) {
+                dirtyCallback.markChunkDirty(idx);
+            }
+        }
+    }
+
+    public int getVoxelBuffer() { return voxelBuffer; }
+    public int getPaletteBuffer() { return paletteBuffer; }
+    public int getChunkInfoBuffer() { return chunkInfoBuffer; }
+    public int getDirtyFlagBuffer() { return dirtyFlagBuffer; }
+    public int getChunkCoordToIndexBuffer() { return chunkCoordToIndexBuffer; }
+    public int getVAO() { return vao; }
+    public int getChunkCount() { return chunkCount; }
+    public int getGridSizeX() { return Math.max(1, maxX - minX + 1); }
+    public int getGridSizeY() { return Math.max(1, maxY - minY + 1); }
+    public int getGridSizeZ() { return Math.max(1, maxZ - minZ + 1); }
+    public int getMinX() { return minX; }
+    public int getMinY() { return minY; }
+    public int getMinZ() { return minZ; }
+
+    private long key(int x, int y, int z) {
+        long cx = ((long)x) & 0xFFFFF;
+        long cy = ((long)y) & 0xFFFFF;
+        long cz = ((long)z) & 0xFFFFF;
+        return (cx << 40) | (cy << 20) | cz;
+    }
+
+    public void cleanup() {
+        glUnmapNamedBuffer(voxelBuffer);
+        glUnmapNamedBuffer(paletteBuffer);
+        glUnmapNamedBuffer(dirtyFlagBuffer);
+        if (mappedChunkCoordToIndex != null) {
+            glUnmapNamedBuffer(chunkCoordToIndexBuffer);
+        }
+        glDeleteBuffers(new int[]{voxelBuffer, paletteBuffer, chunkInfoBuffer, dirtyFlagBuffer, chunkCoordToIndexBuffer});
+        glDeleteVertexArrays(vao);
+        LOGGER.info("ChunkStorage cleaned up");
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\mixin\WorldRendererMixin.java =====
+package com.imsooffline.quantum.mixin;
+
+import com.imsooffline.quantum.engine.core.Engine;
+import net.minecraft.client.render.RenderLayer;
+import net.minecraft.client.render.WorldRenderer;
+import net.minecraft.client.util.math.MatrixStack;
+import org.joml.Matrix4f;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+@Mixin(WorldRenderer.class)
+public class WorldRendererMixin {
+
+    /**
+     * Called at the beginning of WorldRenderer.render.
+     * This runs our custom chunk renderer once per frame.
+     */
+    @Inject(method = "render", at = @At("HEAD"))
+    private void onRenderStart(CallbackInfo ci) {
+        Engine.getInstance().renderChunks();
+    }
+
+    /**
+     * Redirects every call to renderLayer (the vanilla chunk layer renderer)
+     * to an empty method, effectively disabling vanilla chunk rendering.
+     * The signature matches Yarn mappings for Minecraft 1.20.1.
+     */
+    @Redirect(
+        method = "render",
+        at = @At(
+            value = "INVOKE",
+            target = "Lnet/minecraft/client/render/WorldRenderer;renderLayer(Lnet/minecraft/client/render/RenderLayer;Lnet/minecraft/client/util/math/MatrixStack;DDDLorg/joml/Matrix4f;)V"
+        )
+    )
+    private void skipVanillaChunkRendering(WorldRenderer worldRenderer, RenderLayer renderLayer,
+                                           MatrixStack matrices, double x, double y, double z,
+                                           Matrix4f projectionMatrix) {
+        // Intentionally empty – vanilla chunk rendering is skipped
+    }
+}
+
+
+// ===== src\main\java\com\imsooffline\quantum\QuantumMod.java =====
+package com.imsooffline.quantum;
+
+import com.imsooffline.quantum.config.QuantumOverlay;
+import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public class QuantumMod implements ModInitializer, ClientModInitializer {
+    public static final String MOD_ID = "quantum";
+    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+    @Override
+    public void onInitialize() {
+        LOGGER.info("[Quantum] Server side.");
+    }
+
+    @Override
+    public void onInitializeClient() {
+        LOGGER.info("[Quantum] Client side.");
+        HudRenderCallback.EVENT.register(new QuantumOverlay());
+    }
+}
+
+
+// ===== src\main\resources\assets\quantum\shader\programs\quantum\build_meshlet.comp =====
+#version 450 core
+#extension GL_KHR_shader_subgroup_ballot : require
+#extension GL_KHR_shader_subgroup_arithmetic : require
+
+layout(local_size_x = 8, local_size_y = 8, local_size_z = 8) in;
+
+// Constants matching Java limits (must be large enough)
+#define MAX_CLUSTERS 2000000
+#define MAX_MESHLETS 8000000
+
+// Input buffers
+layout(std430, binding = 0) buffer VoxelBuffer { uint voxels[]; };
+layout(std430, binding = 1) buffer PaletteBuffer { uint palettes[]; };
+layout(std430, binding = 2) buffer VertexBuffer { uint vertices[]; };
+layout(std430, binding = 3) buffer IndexBuffer { uint indices[]; };
+layout(std430, binding = 4) buffer ChunkInfo { ivec4 chunkInfo[]; };
+layout(std430, binding = 5) buffer ClusterBuffer {
+    vec4 clusterBounds[MAX_CLUSTERS];
+    uint clusterMeshletOffset[MAX_CLUSTERS];
+    uint clusterMeshletCount[MAX_CLUSTERS];
+};
+layout(std430, binding = 6) buffer MeshletCounter { uint meshletCounter; };
+layout(std430, binding = 7) buffer ClusterCounter { uint clusterCounter; };
+layout(std430, binding = 8) buffer DirtyQueue { uint dirtyIndices[]; };
+layout(std430, binding = 9) buffer DirtyFlags { uint dirty[]; };
+layout(std430, binding = 10) buffer QueueHead { uint head; };
+layout(std430, binding = 11) buffer QueueTail { uint tail; };
+layout(std430, binding = 12) buffer ChunkCoordToIndex { uint coordToIndex[]; };
+layout(std430, binding = 13) buffer MeshletMetaOut { uint metaOut[1 + MAX_MESHLETS * 6]; };
+
+uniform uint maxMeshlets;
+uniform uint maxClusters;
+uniform uint chunkCount;
+uniform uint maxDirtyChunks;
+uniform uvec3 chunkGridSize;
+uniform uvec3 worldMin;
+
+// Shared memory (global scope)
+shared uint localMeshletCounts[256];
+shared uint localMeshletPrefix[256];
+shared uint subgroupSums[32];
+shared uint chunkBlocks[4096];
+shared uint neighbourBoundary[8*8];
+
+// ----- Helper functions -----
+uint getBlockLocal(ivec3 localPos) {
+    uint idx = localPos.x + 16 * (localPos.y + 16 * localPos.z);
+    return chunkBlocks[idx];
+}
+
+uint getVoxelGlobal(uint baseVoxel, uint basePalette, uint localIdx) {
+    uint wordIdx = baseVoxel + (localIdx >> 2);
+    uint shift = (localIdx & 3) * 8;
+    uint paletteIdx = (voxels[wordIdx] >> shift) & 0xFFu;
+    return palettes[basePalette + paletteIdx];
+}
+
+uint getBlockGlobal(ivec3 worldPos) {
+    ivec3 chunkCoord = worldPos >> 4;
+    ivec3 localCoord = chunkCoord - ivec3(worldMin);
+    if (any(lessThan(localCoord, ivec3(0))) || any(greaterThanEqual(localCoord, chunkGridSize)))
+        return 0u;
+    uint linearChunk = localCoord.x * chunkGridSize.y * chunkGridSize.z +
+                       localCoord.y * chunkGridSize.z +
+                       localCoord.z;
+    if (linearChunk >= chunkCount) return 0u;
+    uint chunkIdx = coordToIndex[linearChunk];
+    if (chunkIdx >= chunkCount) return 0u;
+    int baseVoxel = chunkInfo[chunkIdx].w;
+    int basePalette = baseVoxel + 1024;
+    ivec3 local = worldPos & 15;
+    uint localIdx = local.x + 16 * (local.y + 16 * local.z);
+    return getVoxelGlobal(baseVoxel, basePalette, localIdx);
+}
+
+void emitRectangle(ivec3 chunkOrigin, int face, uint clusterId, uint localMeshletId, uint globalMeshletId,
+                   uint uStart, uint uEnd, uint vStart, uint vEnd, float wPos) {
+    uint baseVertex = globalMeshletId * 4;
+    uint baseIndex  = globalMeshletId * 3;
+    uint baseMeta   = 1 + globalMeshletId * 6;
+
+    int uAxis, vAxis, wAxis, sign;
+    if (face == 0) { uAxis=1; vAxis=2; wAxis=0; sign=1; }
+    else if (face == 1) { uAxis=1; vAxis=2; wAxis=0; sign=-1; }
+    else if (face == 2) { uAxis=0; vAxis=2; wAxis=1; sign=1; }
+    else if (face == 3) { uAxis=0; vAxis=2; wAxis=1; sign=-1; }
+    else if (face == 4) { uAxis=0; vAxis=1; wAxis=2; sign=1; }
+    else { uAxis=0; vAxis=1; wAxis=2; sign=-1; }
+
+    vec3 origin = vec3(chunkOrigin);
+    vec3 localCorners[4];
+    localCorners[0] = vec3(float(uStart), float(vStart), wPos);
+    localCorners[1] = vec3(float(uEnd),   float(vStart), wPos);
+    localCorners[2] = vec3(float(uStart), float(vEnd),   wPos);
+    localCorners[3] = vec3(float(uEnd),   float(vEnd),   wPos);
+
+    vec3 world[4];
+    for (int i=0; i<4; i++) {
+        world[i][uAxis] = origin[uAxis] + localCorners[i].x;
+        world[i][vAxis] = origin[vAxis] + localCorners[i].y;
+        world[i][wAxis] = origin[wAxis] + localCorners[i].z;
+    }
+
+    for (int i=0; i<4; i++) {
+        uint outIdx = baseVertex + i;
+        vertices[outIdx*3+0] = floatBitsToUint(world[i].x);
+        vertices[outIdx*3+1] = floatBitsToUint(world[i].y);
+        vertices[outIdx*3+2] = floatBitsToUint(world[i].z);
+    }
+
+    uint i0=baseVertex+0, i1=baseVertex+1, i2=baseVertex+2, i3=baseVertex+3;
+    indices[baseIndex+0] = (i1<<16) | i0;
+    indices[baseIndex+1] = (i2<<16) | i2;
+    indices[baseIndex+2] = (i3<<16) | i1;
+
+    vec3 center = (world[0]+world[1]+world[2]+world[3]) * 0.25;
+    float radius = length(world[0] - center);
+    metaOut[baseMeta+0] = floatBitsToUint(center.x);
+    metaOut[baseMeta+1] = floatBitsToUint(center.y);
+    metaOut[baseMeta+2] = floatBitsToUint(center.z);
+    metaOut[baseMeta+3] = floatBitsToUint(radius);
+    metaOut[baseMeta+4] = globalMeshletId;
+    metaOut[baseMeta+5] = 0;
+
+    if (localMeshletId == 0) {
+        clusterMeshletOffset[clusterId] = globalMeshletId;
+    }
+}
+
+void main() {
+    // Consume a dirty chunk
+    uint chunkIdx = 0xFFFFFFFFu;
+    bool gotChunk = false;
+    uint currentTail = atomicAdd(tail, 1);
+    uint currentHead = head;
+    if (currentTail < currentHead) {
+        uint idx = currentTail % maxDirtyChunks;
+        chunkIdx = dirtyIndices[idx];
+        if (chunkIdx < chunkCount && dirty[chunkIdx] != 0u) gotChunk = true;
+    } else {
+        atomicAdd(tail, -1);
+        return;
+    }
+    if (!gotChunk) return;
+
+    ivec4 info = chunkInfo[chunkIdx];
+    ivec3 chunkOrigin = info.xyz;
+    int baseVoxel = info.w;
+    int basePalette = baseVoxel + 1024;
+
+    // Load entire chunk into shared memory
+    for (uint i = gl_LocalInvocationIndex; i < 4096; i += 256) {
+        uint paletteIdx = getVoxelGlobal(baseVoxel, basePalette, i);
+        chunkBlocks[i] = palettes[basePalette + paletteIdx];
+    }
+    barrier();
+
+    // Each thread handles one cluster (2x2x2 per chunk)
+    ivec3 clusterCoord = ivec3(gl_GlobalInvocationID.xyz) % 2;
+    if (any(greaterThanEqual(clusterCoord, ivec3(2)))) return;
+    ivec3 clusterMin = clusterCoord * 8;
+    ivec3 clusterMax = clusterMin + 8;
+
+    // First pass: count rectangle runs
+    uint localCount = 0;
+    for (int face = 0; face < 6; face++) {
+        int uAxis, vAxis, wAxis, sign;
+        if (face == 0) { uAxis=1; vAxis=2; wAxis=0; sign=1; }
+        else if (face == 1) { uAxis=1; vAxis=2; wAxis=0; sign=-1; }
+        else if (face == 2) { uAxis=0; vAxis=2; wAxis=1; sign=1; }
+        else if (face == 3) { uAxis=0; vAxis=2; wAxis=1; sign=-1; }
+        else if (face == 4) { uAxis=0; vAxis=1; wAxis=2; sign=1; }
+        else { uAxis=0; vAxis=1; wAxis=2; sign=-1; }
+
+        for (int w = 0; w < 8; w++) {
+            float wPos = (sign == 1) ? float(w + 1) : float(w);
+            if (gl_LocalInvocationIndex == 0) {
+                for (int du = 0; du < 8; du++) {
+                    for (int dv = 0; dv < 8; dv++) {
+                        ivec3 localPos = clusterMin + ivec3(du, dv, w);
+                        ivec3 worldPos = chunkOrigin * 16 + localPos;
+                        ivec3 offset = ivec3(0);
+                        offset[wAxis] = sign;
+                        ivec3 neighbourWorld = worldPos + offset;
+                        uint nid = getBlockGlobal(neighbourWorld);
+                        neighbourBoundary[du*8 + dv] = nid;
+                    }
+                }
+            }
+            barrier();
+
+            uint u = gl_GlobalInvocationID.x;
+            uint v = gl_GlobalInvocationID.y;
+            if (u >= 8 || v >= 8) continue;
+
+            ivec3 localPos = clusterMin + ivec3(u, v, w);
+            uint blockId = getBlockLocal(localPos);
+            if (blockId == 0u) continue;
+
+            uint neighbourId = neighbourBoundary[u*8 + v];
+            if (neighbourId != 0u) continue;
+
+            bool startRun = true;
+            if (u > 0) {
+                ivec3 prevLocal = clusterMin + ivec3(u-1, v, w);
+                uint prevBlock = getBlockLocal(prevLocal);
+                uint prevNeighbour = neighbourBoundary[(u-1)*8 + v];
+                if (prevBlock == blockId && prevNeighbour == 0u) {
+                    startRun = false;
+                }
+            }
+            if (startRun) localCount++;
+        }
+    }
+
+    // Subgroup prefix sum
+    uint subgroupOffset = subgroupExclusiveAdd(localCount);
+    uint subgroupTotal = subgroupAdd(localCount);
+    uint localIdx = gl_LocalInvocationIndex;
+    uint subgroupIdx = gl_SubgroupID;
+    uint subgroupsPerWorkgroup = 256 / gl_SubgroupSize;
+
+    if (subgroupIdx == 0) {
+        subgroupSums[gl_SubgroupInvocationID] = subgroupTotal;
+    }
+    barrier();
+    uint groupPrefix = 0;
+    for (uint i = 0; i < subgroupsPerWorkgroup; i++) {
+        if (subgroupIdx > i) groupPrefix += subgroupSums[i];
+    }
+    uint clusterMeshletStart = groupPrefix + subgroupOffset;
+    uint clusterTotal = groupPrefix + subgroupTotal;
+
+    // Reserve global meshlet range
+    uint globalMeshletBase = 0;
+    bool overflow = false;
+    uint clusterId = 0xFFFFFFFFu;
+    if (clusterTotal > 0) {
+        globalMeshletBase = atomicAdd(meshletCounter, clusterTotal);
+        if (globalMeshletBase + clusterTotal >= maxMeshlets) {
+            atomicAdd(meshletCounter, -int(clusterTotal));
+            overflow = true;
+        } else {
+            clusterId = atomicAdd(clusterCounter, 1);
+            if (clusterId < maxClusters) {
+                vec3 clusterWorldMin = vec3(chunkOrigin * 16 + clusterMin);
+                vec3 clusterWorldMax = vec3(chunkOrigin * 16 + clusterMax);
+                vec3 center = (clusterWorldMin + clusterWorldMax) * 0.5;
+                float radius = length(clusterWorldMax - center);
+                clusterBounds[clusterId] = vec4(center, radius);
+                clusterMeshletOffset[clusterId] = globalMeshletBase;
+                clusterMeshletCount[clusterId] = clusterTotal;
+            }
+        }
+    }
+
+    // Second pass: emit rectangles
+    if (!overflow && clusterTotal > 0) {
+        uint emitted = 0;
+        for (int face = 0; face < 6; face++) {
+            int uAxis, vAxis, wAxis, sign;
+            if (face == 0) { uAxis=1; vAxis=2; wAxis=0; sign=1; }
+            else if (face == 1) { uAxis=1; vAxis=2; wAxis=0; sign=-1; }
+            else if (face == 2) { uAxis=0; vAxis=2; wAxis=1; sign=1; }
+            else if (face == 3) { uAxis=0; vAxis=2; wAxis=1; sign=-1; }
+            else if (face == 4) { uAxis=0; vAxis=1; wAxis=2; sign=1; }
+            else { uAxis=0; vAxis=1; wAxis=2; sign=-1; }
+
+            for (int w = 0; w < 8; w++) {
+                float wPos = (sign == 1) ? float(w + 1) : float(w);
+                if (gl_LocalInvocationIndex == 0) {
+                    for (int du = 0; du < 8; du++) {
+                        for (int dv = 0; dv < 8; dv++) {
+                            ivec3 localPos = clusterMin + ivec3(du, dv, w);
+                            ivec3 worldPos = chunkOrigin * 16 + localPos;
+                            ivec3 offset = ivec3(0);
+                            offset[wAxis] = sign;
+                            ivec3 neighbourWorld = worldPos + offset;
+                            uint nid = getBlockGlobal(neighbourWorld);
+                            neighbourBoundary[du*8 + dv] = nid;
+                        }
+                    }
+                }
+                barrier();
+
+                uint u = gl_GlobalInvocationID.x;
+                uint v = gl_GlobalInvocationID.y;
+                if (u >= 8 || v >= 8) continue;
+
+                ivec3 localPos = clusterMin + ivec3(u, v, w);
+                uint blockId = getBlockLocal(localPos);
+                if (blockId == 0u) continue;
+
+                uint neighbourId = neighbourBoundary[u*8 + v];
+                if (neighbourId != 0u) continue;
+
+                bool startRun = true;
+                if (u > 0) {
+                    ivec3 prevLocal = clusterMin + ivec3(u-1, v, w);
+                    uint prevBlock = getBlockLocal(prevLocal);
+                    uint prevNeighbour = neighbourBoundary[(u-1)*8 + v];
+                    if (prevBlock == blockId && prevNeighbour == 0u) {
+                        startRun = false;
+                    }
+                }
+                if (startRun) {
+                    uint endU = u;
+                    while (endU+1 < 8) {
+                        ivec3 nextLocal = clusterMin + ivec3(endU+1, v, w);
+                        uint nextBlock = getBlockLocal(nextLocal);
+                        uint nextNeighbour = neighbourBoundary[(endU+1)*8 + v];
+                        if (nextBlock == blockId && nextNeighbour == 0u) {
+                            endU++;
+                        } else {
+                            break;
+                        }
+                    }
+                    uint localMeshletId = clusterMeshletStart + emitted;
+                    uint globalMeshletId = globalMeshletBase + localMeshletId;
+                    emitRectangle(chunkOrigin, face, clusterId, localMeshletId, globalMeshletId,
+                                  u, endU+1, v, v+1, wPos);
+                    emitted++;
+                }
+            }
+        }
+    }
+
+    if (gl_LocalInvocationIndex == 0 && !overflow) {
+        dirty[chunkIdx] = 0u;
+    }
+}
+
+
+// ===== src\main\resources\assets\quantum\shader\programs\quantum\compact_draws.comp =====
+#version 450 core
+#extension GL_KHR_shader_subgroup_ballot : require
+#extension GL_KHR_shader_subgroup_arithmetic : require
+
+layout(local_size_x = 256) in;
+
+// Input: sparse indirect commands (5 uints per meshlet)
+layout(std430, binding = 0) readonly buffer InputCommands {
+    uint inCmds[];   // per meshlet: indexCount, instanceCount, firstIndex, baseVertex, baseInstance
+};
+
+// Output: compacted indirect commands (same layout)
+layout(std430, binding = 1) buffer OutputCommands {
+    uint outCmds[];
+};
+
+// Output: number of visible meshlets (draw count)
+layout(std430, binding = 2) buffer DrawCount {
+    uint drawCount;
+};
+
+// Input: total meshlet count (max bound)
+layout(std430, binding = 3) buffer MeshletCounter {
+    uint meshletCount;
+};
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= meshletCount) return;
+
+    uint base = idx * 5;
+    uint visible = inCmds[base + 1];   // instanceCount (0 or 1 after culling)
+
+    // Use subgroup prefix sum to compute output index for visible draws
+    uint prefix = subgroupExclusiveAdd(visible);
+    uint total = subgroupAdd(visible);
+
+    if (visible != 0u) {
+        uint outIdx = prefix;
+        uint outBase = outIdx * 5;
+        // Copy the whole command (5 uints)
+        outCmds[outBase + 0] = inCmds[base + 0];
+        outCmds[outBase + 1] = inCmds[base + 1];
+        outCmds[outBase + 2] = inCmds[base + 2];
+        outCmds[outBase + 3] = inCmds[base + 3];
+        outCmds[outBase + 4] = inCmds[base + 4];
+    }
+
+    // Only the first thread in each subgroup adds the subgroup total to the global draw count
+    if (gl_SubgroupInvocationID == 0u) {
+        atomicAdd(drawCount, total);
+    }
+}
+
+
+// ===== src\main\resources\assets\quantum\shader\programs\quantum\cull_cluster.comp =====
+#version 450 core
+layout(local_size_x = 256) in;
+
+layout(std430, binding = 0) readonly buffer ClusterBuffer {
+    vec4 bounds[];
+    uint offset[];
+    uint count[];
+};
+layout(std430, binding = 1) buffer IndirectBuffer {
+    uint commands[];
+};
+layout(std140, binding = 0) uniform Camera {
+    mat4 viewProj;
+    mat4 prevViewProj;
+    vec4 camPos;
+    vec4 params;
+};
+layout(std430, binding = 2) buffer ClusterCounter { uint clusterCount; };
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= clusterCount) return;
+
+    vec4 centerClip = viewProj * vec4(bounds[idx].xyz, 1.0);
+    float radius = bounds[idx].w;
+    float radiusClip = radius * length(viewProj[0].xyz);
+    bool inside = centerClip.w > 0.0 &&
+                  abs(centerClip.x) <= centerClip.w + radiusClip &&
+                  abs(centerClip.y) <= centerClip.w + radiusClip &&
+                  centerClip.z + radiusClip >= 0.0 &&
+                  centerClip.z - radiusClip <= centerClip.w;
+
+    uint firstMeshlet = offset[idx];
+    uint meshletCount = count[idx];
+    if (!inside) {
+        for (uint i = 0; i < meshletCount; i++) {
+            uint cmdBase = (firstMeshlet + i) * 5;
+            commands[cmdBase + 1] = 0u;
+        }
+    }
+}
+
+
+// ===== src\main\resources\assets\quantum\shader\programs\quantum\hzb_build.comp =====
+#version 450 core
+layout(local_size_x = 8, local_size_y = 8) in;
+layout(binding = 0, r32f) readonly uniform image2D srcDepth;
+layout(binding = 1, r32f) writeonly uniform image2D dstDepth;
+void main() {
+    ivec2 p = ivec2(gl_GlobalInvocationID.xy);
+    ivec2 s = p * 2;
+    float d0 = imageLoad(srcDepth, s).r;
+    float d1 = imageLoad(srcDepth, s + ivec2(1,0)).r;
+    float d2 = imageLoad(srcDepth, s + ivec2(0,1)).r;
+    float d3 = imageLoad(srcDepth, s + ivec2(1,1)).r;
+    float maxDepth = max(max(d0, d1), max(d2, d3));
+    imageStore(dstDepth, p, vec4(maxDepth));
+}
+
+
+// ===== src\main\resources\assets\quantum\shader\programs\quantum\reset_indirect.comp =====
+#version 450 core
+layout(local_size_x = 256) in;
+
+layout(std430, binding = 0) buffer IndirectBuffer {
+    uint commands[]; // 5 uints per command: indexCount, instanceCount, firstIndex, baseVertex, baseInstance
+};
+
+uniform uint maxMeshlets;
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= maxMeshlets) return;
+    uint base = idx * 5;
+    commands[base + 0] = 6u;   // indexCount (6 indices per quad)
+    commands[base + 1] = 0u;   // instanceCount (culled by default)
+    commands[base + 2] = 0u;   // firstIndex (will be overwritten by meshlet builder)
+    commands[base + 3] = 0u;   // baseVertex
+    commands[base + 4] = 0u;   // baseInstance
+}
+
+
+// ===== src\main\resources\assets\quantum\shader\programs\quantum\reset_instance.comp =====
+#version 450 core
+layout(local_size_x = 256) in;
+
+layout(std430, binding = 0) buffer IndirectBuffer {
+    uint commands[];   // 5 uints per command: indexCount, instanceCount, firstIndex, baseVertex, baseInstance
+};
+
+uniform uint meshletCount;
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= meshletCount) return;
+    uint base = idx * 5;
+    commands[base + 1] = 0;   // set instanceCount to 0
+}
+
+
+// ===== src\main\resources\assets\quantum\shader\programs\quantum\temporal.comp =====
+#version 450 core
+#extension GL_KHR_shader_subgroup_ballot : require
+
+layout(local_size_x = 256) in;
+
+layout(std430, binding = 0) buffer PrevVisible { uint prev[]; };
+layout(std430, binding = 1) buffer CurVisible { uint cur[]; };
+layout(std140, binding = 0) uniform Camera {
+    mat4 viewProj;
+    mat4 dummy; // not used
+    vec4 camPos;
+    vec4 params;
+};
+layout(std140, binding = 1) uniform PrevCamera {
+    mat4 prevViewProj;
+    vec3 prevCamPos;
+    float padding;
+};
+layout(std430, binding = 2) buffer MeshletMetaBuffer {
+    vec4 bounds[];
+    uint pageId[];
+    uint lod[];
+    uint material[];
+    uint flags[];
+};
+layout(std430, binding = 3) buffer MeshletCounter { uint meshletCount; };
+uniform sampler2D hizTex;
+
+shared uint temp[256];
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= meshletCount) return;
+
+    uint meshletId = prev[idx];
+    uint visible = 0;
+    if (meshletId != 0xFFFFFFFF && meshletId < meshletCount) {
+        vec4 curClip = viewProj * vec4(bounds[meshletId].xyz, 1.0);
+        bool inside = curClip.w > 0.0 && abs(curClip.x) <= curClip.w && abs(curClip.y) <= curClip.w && curClip.z >= 0.0 && curClip.z <= curClip.w;
+        if (inside) {
+            vec2 screenMin = (curClip.xy / curClip.w) * 0.5 + 0.5;
+            vec2 screenMax = screenMin;
+            float radiusSS = bounds[meshletId].w / curClip.w * params.z;
+            screenMin -= radiusSS;
+            screenMax += radiusSS;
+            screenMin = clamp(screenMin, 0.0, 1.0);
+            screenMax = clamp(screenMax, 0.0, 1.0);
+            vec2 size = screenMax - screenMin;
+            float maxSize = max(size.x, size.y);
+            int mip = int(ceil(log2(1.0 / maxSize)));
+            mip = clamp(mip, 0, textureQueryLevels(hizTex) - 1);
+            ivec2 hizSize = textureSize(hizTex, mip);
+            vec2 uv = (screenMin + screenMax) * 0.5;
+            float depthSample = texelFetch(hizTex, ivec2(uv * hizSize), mip).r;
+            inside = (curClip.z / curClip.w) < depthSample;
+        }
+        visible = inside ? 1u : 0u;
+    }
+
+    // Prefix sum (same as before)
+    uint localIdx = gl_LocalInvocationID.x;
+    uint subgroupPrefix = subgroupExclusiveAdd(visible);
+    temp[localIdx] = visible;
+    barrier();
+    for (uint stride = 1; stride < 256; stride <<= 1) {
+        uint index = (localIdx + 1) * stride * 2 - 1;
+        if (index < 256) temp[index] += temp[index - stride];
+        barrier();
+    }
+    uint groupTotal = temp[255];
+    uint groupPrefix = (localIdx > 0) ? temp[localIdx - 1] : 0;
+    uint globalPrefix = groupPrefix + subgroupPrefix;
+
+    if (visible == 1) {
+        cur[globalPrefix] = meshletId;
+    }
+    if (idx == 0) cur[0] = groupTotal;
+}
+
+
+// ===== src\main\resources\assets\quantum\shader\programs\quantum\visibility.comp =====
+#version 450 core
+layout(local_size_x = 256) in;
+
+struct MeshletMeta {
+    vec4 bounds;
+    uint pageId;
+    uint lod;
+    uint material;
+    uint flags;
+};
+
+layout(std430, binding = 0) readonly buffer MeshletMetaBuffer { MeshletMeta meshlets[]; };
+layout(std430, binding = 1) buffer IndirectBuffer {
+    uint commands[];
+};
+layout(std140, binding = 0) uniform Camera {
+    mat4 viewProj;
+    mat4 prevViewProj;
+    vec4 camPos;
+    vec4 params;
+};
+layout(std430, binding = 2) buffer MeshletCounter { uint meshletCount; };
+uniform sampler2D hizTex;
+
+void main() {
+    uint idx = gl_GlobalInvocationID.x;
+    if (idx >= meshletCount) return;
+
+    uint base = idx * 5;
+    if (commands[base + 1] == 0u) return;
+
+    MeshletMeta m = meshlets[idx];
+    vec4 centerClip = viewProj * vec4(m.bounds.xyz, 1.0);
+    bool inside = centerClip.w > 0.0 &&
+                  abs(centerClip.x) <= centerClip.w &&
+                  abs(centerClip.y) <= centerClip.w &&
+                  centerClip.z >= 0.0 &&
+                  centerClip.z <= centerClip.w;
+
+    uint visible = 0;
+    if (inside) {
+        vec2 screenCenter = (centerClip.xy / centerClip.w) * 0.5 + 0.5;
+        float radiusSS = m.bounds.w / centerClip.w * params.z;
+        vec2 screenMin = screenCenter - radiusSS;
+        vec2 screenMax = screenCenter + radiusSS;
+        screenMin = clamp(screenMin, 0.0, 1.0);
+        screenMax = clamp(screenMax, 0.0, 1.0);
+        vec2 size = screenMax - screenMin;
+        float maxSize = max(size.x, size.y);
+        int mip = int(ceil(log2(1.0 / maxSize)));
+        mip = clamp(mip, 0, textureQueryLevels(hizTex) - 1);
+        ivec2 hizSize = textureSize(hizTex, mip);
+        vec2 uv = (screenMin + screenMax) * 0.5;
+        float occluderDepth = texelFetch(hizTex, ivec2(uv * hizSize), mip).r;
+        if ((centerClip.z / centerClip.w) < occluderDepth) {
+            visible = 1u;
+        }
+    }
+
+    commands[base + 1] = visible;
+}
+
+
